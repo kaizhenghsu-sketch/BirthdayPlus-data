@@ -1,0 +1,2615 @@
+[
+  {
+    "id": "wangsteak-dbs-2026",
+    "merchant": "王品牛排",
+    "title": "星展饗樂卡平日壽星優惠",
+    "summary": "首年享平日買一送一，持卡滿一年享平日第二客半價。",
+    "category": "dining",
+    "cuisine": "steak",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限持星展饗樂生活卡，詳細排除日與門市規定請見官網。"
+    ],
+    "redemption": [
+      "請前往官方網站查看最新活動條款並預約用餐。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.wangsteak.com.tw/newsDetail.php?newsurl=2025DBSBirthdaygift",
+    "bookingURL": "https://wowfoods.cc/reserve_wangsteak",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "牛排",
+      "聚餐",
+      "信用卡",
+      "訂位"
+    ]
+  },
+  {
+    "id": "starbucks-rewards",
+    "merchant": "星巴克",
+    "title": "點中杯飲品，生日月享切片蛋糕",
+    "summary": "星禮程綠／金星會員生日月買中杯以上飲品招待切片蛋糕。",
+    "category": "cafe",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限星禮程綠星級或金星級會員，完整條款請見官網。"
+    ],
+    "redemption": [
+      "請前往官網或星巴克 App 確認回饋內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.starbucks.com.tw/rewards/rewards_privacy.jspx",
+    "tags": [
+      "咖啡",
+      "蛋糕",
+      "會員"
+    ]
+  },
+  {
+    "id": "ikea-family",
+    "merchant": "IKEA 宜家家居",
+    "title": "宜家卡生日雙禮：主餐半價與抵用券",
+    "summary": "瑞典餐廳主餐第二道半價，另享百元滿額商品抵用券。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限完成驗證之宜家卡會員，適用範圍與規則請見官網。"
+    ],
+    "redemption": [
+      "請前往官方網站查看生日禮券領取與門市使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.ikea.com.tw/zh/family/birthdayoffer",
+    "reservable": false,
+    "tags": [
+      "會員",
+      "主餐",
+      "家具",
+      "ikea"
+    ]
+  },
+  {
+    "id": "uniqlo-online",
+    "merchant": "UNIQLO",
+    "title": "網路商店滿千折百生日券",
+    "summary": "已填寫生日的台灣會員，生日月享網路商店滿 NT$1,000 折 NT$100。",
+    "category": "shopping",
+    "areas": [
+      "線上"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限已登錄生日之台灣會員帳號，詳細規範請見官網。"
+    ],
+    "redemption": [
+      "請前往 UNIQLO 官網查看優惠券發放與結帳規則。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://faq-tw.uniqlo.com/pkb_Home_UQ_TW?fs=Search&id=kA0Ie000000TOxo&l=zh_TW",
+    "tags": [
+      "服飾",
+      "會員",
+      "折價券",
+      "滿千"
+    ]
+  },
+  {
+    "id": "skm-silver",
+    "merchant": "新光三越",
+    "title": "銀卡會員生日當天點數 2 倍",
+    "summary": "銀卡會員生日當天消費過卡，合資格交易享點數兩倍回饋。",
+    "category": "shopping",
+    "areas": [
+      "臺北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當日",
+    "eligibility": [
+      "限新光三越銀卡會員本人，排除項目請見官網公告。"
+    ],
+    "redemption": [
+      "請前往官網確認適用館別與點數回饋說明。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.skm.com.tw/MemberSilver",
+    "tags": [
+      "百貨",
+      "會員",
+      "點數"
+    ]
+  },
+  {
+    "id": "muji-passport",
+    "merchant": "MUJI 無印良品",
+    "title": "MUJI passport 會員生日禮",
+    "summary": "完成生日設定之會員，生日當月可獲專屬生日禮遇。",
+    "category": "shopping",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限 MUJI passport 會員並填妥生日，詳情以官網為準。"
+    ],
+    "redemption": [
+      "請前往官網或開啟 MUJI passport App 查詢生日券。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://consumerservice.muji.tw/guide/1/6",
+    "tags": [
+      "會員",
+      "居家",
+      "文具"
+    ]
+  },
+  {
+    "id": "eslite-gold",
+    "merchant": "誠品生活",
+    "title": "金卡會員生日電子優惠券",
+    "summary": "生日月依會員卡別獲發購書與誠品線上滿額折價券。",
+    "category": "shopping",
+    "areas": [
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限誠品金卡以上會員，完整禮遇與通路限制請見官網。"
+    ],
+    "redemption": [
+      "請前往官網確認會員權益與電子券使用辦法。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://meet.eslite.com/tw/tc/member/memberbenefits",
+    "tags": [
+      "購書",
+      "書店",
+      "會員"
+    ]
+  },
+  {
+    "id": "mos-order",
+    "merchant": "摩斯漢堡",
+    "title": "MOS Order 會員生日禮",
+    "summary": "會員生日當天於 App 發送專屬生日贈禮券。",
+    "category": "dining",
+    "cuisine": "other",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "限 MOS Order 註冊並填寫生日會員，詳見官網說明。"
+    ],
+    "redemption": [
+      "請前往官網或 MOS Order App 查看生日券面規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.mos.com.tw/member/faq_detail.aspx?id=4",
+    "reservable": false,
+    "tags": [
+      "漢堡",
+      "會員",
+      "速食"
+    ]
+  },
+  {
+    "id": "leofoo-village-birthday-2026",
+    "merchant": "六福村主題遊樂園",
+    "title": "當月壽星現場購票優惠價 NT$690",
+    "summary": "當月壽星本人現場購票 NT$690，同行親友亦享專屬優惠價。",
+    "category": "experience",
+    "areas": [
+      "新竹縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星出示證件現場購票，完整規定以官網為準。"
+    ],
+    "redemption": [
+      "請前往六福村官網確認最新票價、同行名額與檔期。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.leofoovillage.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "樂園",
+      "門票",
+      "新竹",
+      "玩樂"
+    ]
+  },
+  {
+    "id": "janfusun-birthday-2026",
+    "merchant": "劍湖山世界",
+    "title": "當日壽星 NT$100、當月壽星 NT$399",
+    "summary": "國曆生日當天購票只要 NT$100，當月壽星入園享 NT$399 優惠價。",
+    "category": "experience",
+    "areas": [
+      "雲林縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限本人持身分證現場購票，詳細活動規定請見官網。"
+    ],
+    "redemption": [
+      "請前往劍湖山世界官網核對最新購票規範與營業日。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.janfusun.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "樂園",
+      "門票",
+      "雲林",
+      "當日壽星"
+    ]
+  },
+  {
+    "id": "lihpao-resort-birthday-2026",
+    "merchant": "麗寶樂園渡假區",
+    "title": "當月壽星入園 NT$650、摩天輪 NT$200",
+    "summary": "探索世界／馬拉灣當月壽星本人享 NT$650，天空之夢摩天輪 NT$200。",
+    "category": "experience",
+    "areas": [
+      "臺中市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星出示正本證件，水陸園區與同行規則請見官網。"
+    ],
+    "redemption": [
+      "請前往麗寶樂園官網查看最新壽星門票方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.lihpaoresort.com/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "樂園",
+      "摩天輪",
+      "台中",
+      "門票"
+    ]
+  },
+  {
+    "id": "eda-themepark-birthday-2026",
+    "merchant": "義大遊樂世界",
+    "title": "當日壽星 NT$199、當月壽星 NT$666",
+    "summary": "當日壽星入園 NT$199，當月壽星與陪同親友享 NT$666 並贈蛋糕券。",
+    "category": "experience",
+    "areas": [
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限出示有效證件現場購票，連假與細節規定請見官網。"
+    ],
+    "redemption": [
+      "請前往義大遊樂世界官網確認最新活動公告。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.edathemepark.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "樂園",
+      "高雄",
+      "門票",
+      "蛋糕"
+    ]
+  },
+  {
+    "id": "nine-villages-birthday-2026",
+    "merchant": "九族文化村",
+    "title": "當日壽星 NT$500、當月壽星 NT$700 附慶生禮",
+    "summary": "提前線上預約享壽星票價，入園再領生日小禮與當日慶生活動。",
+    "category": "experience",
+    "areas": [
+      "南投縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前完成官網線上預約，詳細辦法以九族官網為準。"
+    ],
+    "redemption": [
+      "請前往九族文化村官網填寫壽星預約並查看規定。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.nine.com.tw/",
+    "tags": [
+      "樂園",
+      "南投",
+      "日月潭",
+      "預約"
+    ]
+  },
+  {
+    "id": "farglory-oceanpark-birthday-2026",
+    "merchant": "遠雄海洋公園",
+    "title": "當月壽星入園優惠價 NT$690",
+    "summary": "當月壽星享門票優惠價，同行親友亦享專屬優惠價。",
+    "category": "experience",
+    "areas": [
+      "花蓮縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星出示證件購票，詳細條件與同行人數請見官網。"
+    ],
+    "redemption": [
+      "請前往遠雄海洋公園官網確認最新門票方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.farglory-oceanpark.com.tw/",
+    "tags": [
+      "樂園",
+      "花蓮",
+      "海洋",
+      "門票"
+    ]
+  },
+  {
+    "id": "window-on-world-birthday-2026",
+    "merchant": "小人國主題樂園",
+    "title": "壽星入園兌換專屬生日好禮與餐飲券",
+    "summary": "當月／當日壽星購票入園享壽星贈禮與餐飲商品券。",
+    "category": "experience",
+    "areas": [
+      "桃園市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限壽星本人出示證件現場購票，完整規定請見官網。"
+    ],
+    "redemption": [
+      "請前往小人國官網查看當期壽星贈禮活動。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.wow.com.tw/",
+    "tags": [
+      "樂園",
+      "桃園",
+      "親子",
+      "門票"
+    ]
+  },
+  {
+    "id": "taipei-101-observatory-birthday",
+    "merchant": "台北 101 觀景台",
+    "title": "會員壽星高空觀景專屬禮遇",
+    "summary": "台北 101 會員生日檔期享觀景台專屬票價或同行優惠。",
+    "category": "experience",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "依台北 101 官網與會員 App 當月公告為準。"
+    ],
+    "redemption": [
+      "請前往台北 101 官方網站查詢最新購票與壽星規定。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.taipei-101.com.tw/",
+    "tags": [
+      "觀景台",
+      "台北",
+      "景點",
+      "會員"
+    ]
+  },
+  {
+    "id": "vieshow-mucrown-birthday",
+    "merchant": "威秀影城 / MUVIE CINEMAS",
+    "title": "影城會員與頂級影廳壽星禮遇",
+    "summary": "iShow 會員與指定頂級影廳提供壽星點數回饋或專屬甜點禮遇。",
+    "category": "experience",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "適用影廳與 iShow 會員規定請見威秀影城官網。"
+    ],
+    "redemption": [
+      "請前往威秀影城官網確認最新壽星觀影辦法。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.vscinemas.com.tw/",
+    "tags": [
+      "電影",
+      "影城",
+      "會員"
+    ]
+  },
+  {
+    "id": "hilai-harbour-birthday-2026",
+    "merchant": "漢來海港自助餐廳",
+    "title": "當日壽星平日 8 折、假日 85 折",
+    "summary": "生日當天憑證件享本人餐費折扣，來美食會員當月另贈專屬好禮。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當日",
+    "eligibility": [
+      "限生日當日本人生日證件核對，排除節日與詳情請見官網。"
+    ],
+    "redemption": [
+      "請前往漢來美食官網確認最新辦法與線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.hilai-foods.com/",
+    "tags": [
+      "吃到飽",
+      "自助餐",
+      "海鮮",
+      "當日壽星"
+    ]
+  },
+  {
+    "id": "ieat-eatogether-birthday-2026",
+    "merchant": "饗食天堂（iEAT 饗愛吃）",
+    "title": "會員當月壽星 96 折券與點數 2 倍",
+    "summary": "iEAT 會員生日當月享饗食天堂等集團品牌 96 折券與點數加倍。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限 iEAT 饗愛吃註冊會員，適用品牌與人數限制請見官網。"
+    ],
+    "redemption": [
+      "請前往 iEAT 官網或 App 查詢生日優惠券規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.ieatogether.com.tw/",
+    "bookingURL": "https://www.feastogether.com.tw/",
+    "tags": [
+      "吃到飽",
+      "饗賓",
+      "會員",
+      "折扣"
+    ]
+  },
+  {
+    "id": "shinyeh-club-birthday",
+    "merchant": "欣葉國際餐飲",
+    "title": "欣葉會員生日當月專屬禮遇",
+    "summary": "加入欣葉俱樂部會員，生日當月可於旗下品牌享專屬好禮券。",
+    "category": "dining",
+    "cuisine": "japanese",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限欣葉官方會員，各品牌禮遇細則請見官網。"
+    ],
+    "redemption": [
+      "請前往欣葉官網確認旗下餐廳最新會員生日方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.shinyeh.com.tw/",
+    "tags": [
+      "日式",
+      "台菜",
+      "會員",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "mala-hotpot-birthday-2026",
+    "merchant": "馬辣頂級麻辣鴛鴦火鍋",
+    "title": "當月壽星提前訂位享海鮮／肉品升級禮",
+    "summary": "馬辣、新馬辣等品牌當月壽星提前預約享全桌海鮮或肉蛋糕好禮。",
+    "category": "dining",
+    "cuisine": "hotpot",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前訂位並主動告知壽星身分，當月贈品依官方公告。"
+    ],
+    "redemption": [
+      "請前往馬辣官方專頁查詢當月活動內容與訂位規定。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.facebook.com/balahotpot",
+    "tags": [
+      "火鍋",
+      "吃到飽",
+      "麻辣鍋",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "kanpai-eats-birthday-2026",
+    "merchant": "乾杯集團（乾杯／老乾杯）",
+    "title": "乾杯 Eats 會員壽星專屬生日禮",
+    "summary": "加入乾杯官方會員，生日當月享精選肉品、飲品或點數禮遇。",
+    "category": "dining",
+    "cuisine": "barbecue",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹縣",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限乾杯 Eats 官方會員，各品牌兌換規範請見官網。"
+    ],
+    "redemption": [
+      "請前往乾杯集團官網查看最新會員生日禮說明。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.kanpai.com.tw/",
+    "bookingURL": "https://inline.app/booking/-Ksq_LYziPrwRXZXlsQT/-N7z6hF7kXdLjH9fEf9b",
+    "tags": [
+      "燒肉",
+      "居酒屋",
+      "會員",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "chien-hotpot-birthday-2026",
+    "merchant": "千葉火鍋",
+    "title": "VIP 會員當月壽星本人 5 折",
+    "summary": "持 VIP 卡當月壽星本人享 5 折，一般壽星亦享專屬餐費折扣。",
+    "category": "dining",
+    "cuisine": "hotpot",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限出示證件與有效卡別，實際折扣依當月官網公告為準。"
+    ],
+    "redemption": [
+      "請前往千葉火鍋官網查詢各門市當月壽星折扣。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.chien-chien.com.tw/",
+    "tags": [
+      "火鍋",
+      "吃到飽",
+      "半價",
+      "會員"
+    ]
+  },
+  {
+    "id": "thaisiam-wa10-birthday-2026",
+    "merchant": "瓦城泰統集團",
+    "title": "wa10 會員當月壽星獨享菜色招待券",
+    "summary": "註冊 wa10 App 會員，生日當月獲發瓦城、時時香等品牌好禮券。",
+    "category": "dining",
+    "cuisine": "other",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限 wa10 會員，適用品牌與低消規範請見官網。"
+    ],
+    "redemption": [
+      "請前往瓦城集團官網或 wa10 App 查看生日優惠券。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.thaisiam.com.tw/",
+    "tags": [
+      "泰式",
+      "中式",
+      "會員",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "lebledor-birthday-2026",
+    "merchant": "金色三麥",
+    "title": "當日壽星送 6 吋蛋糕、當月送精選甜點",
+    "summary": "會員提前預約慶生，生日當天滿額贈 6 吋蛋糕，當月消費贈甜點。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前線上訂位並具會員資格，詳細條款請見官網。"
+    ],
+    "redemption": [
+      "請前往金色三麥官網確認預約天數與最新生日方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.lebledor.com/",
+    "bookingURL": "https://inline.app/booking/lebledor/",
+    "tags": [
+      "餐酒館",
+      "蛋糕",
+      "聚餐",
+      "啤酒"
+    ]
+  },
+  {
+    "id": "tgifridays-birthday-2026",
+    "merchant": "TGI FRIDAYS 星期五美式餐廳",
+    "title": "會員生日餐點券與當日慶生甜點",
+    "summary": "加入開展餐飲會員領取壽星專屬餐點券，當日預約慶生再贈甜點。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹縣",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限開展餐飲會員並依券面條件使用，詳見官網。"
+    ],
+    "redemption": [
+      "請前往 TGI FRIDAYS 台灣官網確認最新壽星禮遇。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.tgifridays.com.tw/",
+    "bookingURL": "https://inline.app/booking/-KzvYo7DTgcAy5Kb4khD",
+    "tags": [
+      "美式",
+      "豬肋排",
+      "聚餐",
+      "會員"
+    ]
+  },
+  {
+    "id": "bite2eat-wings-birthday-2026",
+    "merchant": "薄多義義式手工披薩",
+    "title": "當月壽星幾歲送幾隻雞翅",
+    "summary": "人氣慶生活動，提前預約滿額同行即享壽星年齡等量雞翅。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹縣",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前預約並達同行低消，每日名額依官網公告為準。"
+    ],
+    "redemption": [
+      "請前往薄多義官網確認預約方式與低消門檻。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.bite2eatpizza.com/",
+    "bookingURL": "https://inline.app/booking/-KLOs0sFl_MeWsRzElOf",
+    "tags": [
+      "披薩",
+      "雞翅",
+      "義式",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "umai-yakiniku-birthday-2026",
+    "merchant": "屋馬燒肉",
+    "title": "當日壽星 9 折、當月壽星 95 折贈甜點",
+    "summary": "台中人氣燒肉壽星出示證件享當桌折扣與慶生甜點。",
+    "category": "dining",
+    "cuisine": "barbecue",
+    "areas": [
+      "臺中市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限壽星出示附照證件，詳細規則依屋馬官網公告。"
+    ],
+    "redemption": [
+      "請前往屋馬燒肉官網查看最新訂位與壽星優惠。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.umai.tw/",
+    "tags": [
+      "燒肉",
+      "台中",
+      "折扣",
+      "甜點"
+    ]
+  },
+  {
+    "id": "secondfloor-birthday-2026",
+    "merchant": "貳樓 Second Floor",
+    "title": "會員當月壽星贈生日蛋糕與等級折扣",
+    "summary": "加入貳樓會員享生日蛋糕招待，依等級另享全桌折扣。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "嘉義市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限貳樓註冊會員，各等級回饋細則請見官網。"
+    ],
+    "redemption": [
+      "請前往貳樓官網確認最新會員生日禮與訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.secondfloorcafe.com/",
+    "bookingURL": "https://inline.app/booking/-KXKjbMyZzEgAYIwbVnO:inline-live-2ndfloor",
+    "tags": [
+      "早午餐",
+      "蛋糕",
+      "會員",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "dubuhouse-birthday-2026",
+    "merchant": "涓豆腐",
+    "title": "豆府鐵粉卡當月壽星贈韓式炸雞券",
+    "summary": "註冊豆府鐵粉卡 App，生日當月自動派發韓式炸雞兌換券。",
+    "category": "dining",
+    "cuisine": "other",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限豆府鐵粉卡會員內用達低消，詳情請見官網。"
+    ],
+    "redemption": [
+      "請前往涓豆腐官網查詢會員生日禮與兌換規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.dubuhouse.com.tw/",
+    "bookingURL": "https://inline.app/booking/-KSGa4AkgJGkWgyfbS9C",
+    "tags": [
+      "韓式",
+      "炸雞",
+      "會員",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "hotelroyal-group-birthday-2026",
+    "merchant": "老爺酒店集團",
+    "title": "全台各館壽星住宿贈蛋糕、佈置與禮遇",
+    "summary": "礁溪、北投、知本、新竹、台中、台南各館推出慶生住房加值方案。",
+    "category": "stay",
+    "areas": [
+      "臺北市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "宜蘭縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限官網預訂指定壽星專案並出示證件，各館條款請見官網。"
+    ],
+    "redemption": [
+      "請前往老爺酒店集團官網查看各館最新慶生住宿專案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.hotelroyal.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "飯店",
+      "住宿",
+      "溫泉",
+      "蛋糕"
+    ]
+  },
+  {
+    "id": "royal-taipei-stay-birthday-2026",
+    "merchant": "台北老爺酒店",
+    "title": "生日祝房贈蛋糕與品牌禮，當日再升等",
+    "summary": "當月入住贈生日蛋糕與歐舒丹好禮，生日當天入住享房型升等。",
+    "category": "stay",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限官網預訂生日祝房專案，升等視房況並以官網公告為準。"
+    ],
+    "redemption": [
+      "請前往台北老爺酒店官網查詢房價與專案條款。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.royal-taipei.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "飯店",
+      "住宿",
+      "台北",
+      "升等"
+    ]
+  },
+  {
+    "id": "lakeshore-stay-birthday-2026",
+    "merchant": "煙波大飯店集團",
+    "title": "「生日神隊友」房間佈置加購與館內餐飲折扣",
+    "summary": "官網訂房享超值慶生佈置加購，入住再享館內餐廳與選物折扣。",
+    "category": "stay",
+    "areas": [
+      "新竹市",
+      "臺南市",
+      "宜蘭縣",
+      "花蓮縣",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限煙波官網訂房之當月壽星，適用館別請見官網。"
+    ],
+    "redemption": [
+      "請前往煙波大飯店官網查詢各館壽星住宿禮遇。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.lakeshore.com.tw/",
+    "tags": [
+      "飯店",
+      "住宿",
+      "佈置",
+      "慶生"
+    ]
+  },
+  {
+    "id": "caesarpark-taipei-stay-birthday-2026",
+    "merchant": "台北凱撒大飯店",
+    "title": "壽星住房專案贈 Checkers 自助晚餐",
+    "summary": "當月壽星入住專屬住房專案加贈自助晚餐與生日禮袋。",
+    "category": "stay",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限官網預訂專案並於入住時出示證件，詳見官網。"
+    ],
+    "redemption": [
+      "請前往台北凱撒大飯店官網查看壽星住房詳情。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://taipei.caesarpark.com.tw/",
+    "tags": [
+      "飯店",
+      "住宿",
+      "台北",
+      "自助餐"
+    ]
+  },
+  {
+    "id": "taiurban-kaohsiung-stay-birthday-2026",
+    "merchant": "高雄承億酒店",
+    "title": "誕辰獨享住房專案含氣球佈置與蛋糕早餐",
+    "summary": "入住享客房生日佈置、甜點驚喜與翌日自助早餐，館內餐飲另有壽星折。",
+    "category": "stay",
+    "areas": [
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限官網預訂誕辰專案，房型與日期限制以官網為準。"
+    ],
+    "redemption": [
+      "請前往高雄承億酒店官網查看最新慶生住房方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.taiurbanresort.com.tw/",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "飯店",
+      "住宿",
+      "高雄",
+      "佈置"
+    ]
+  },
+  {
+    "id": "hotelday-birthday-2026",
+    "merchant": "承億文旅",
+    "title": "會員生日折價券折抵 NT$200–NT$500",
+    "summary": "加入承億文旅官網會員，生日月享房費折價券與點數兌換禮遇。",
+    "category": "stay",
+    "areas": [
+      "新北市",
+      "南投縣",
+      "嘉義市",
+      "花蓮縣",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限承億文旅官網會員，折抵門檻與館別依官網公告。"
+    ],
+    "redemption": [
+      "請前往承億文旅官網登入會員查看生日折價券。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.hotelday.com.tw/",
+    "tags": [
+      "文旅",
+      "住宿",
+      "會員",
+      "折價券"
+    ]
+  },
+  {
+    "id": "85cafe-birthday-2026",
+    "merchant": "85度C",
+    "title": "會員壽星生日蛋糕 85 折與飲品好禮",
+    "summary": "透過官方會員領取壽星蛋糕折扣與指定商品專屬優惠。",
+    "category": "cafe",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限 85度C 官方會員，品項與期限請見官網公告。"
+    ],
+    "redemption": [
+      "請前往 85度C 官網確認最新會員生日禮券辦法。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.85cafe.com/",
+    "tags": [
+      "咖啡",
+      "蛋糕",
+      "甜點",
+      "會員"
+    ]
+  },
+  {
+    "id": "misterdonut-birthday-2026",
+    "merchant": "Mister Donut",
+    "title": "檔期甜甜圈買贈與慶生午茶組優惠",
+    "summary": "配合生日慶檔期與官方通路推出甜甜圈優惠組。",
+    "category": "cafe",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "依 Mister Donut 官方當期檔期公告為準。"
+    ],
+    "redemption": [
+      "請前往 Mister Donut 官網查詢最新優惠活動。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.misterdonut.com.tw/",
+    "tags": [
+      "甜甜圈",
+      "甜點",
+      "午茶"
+    ]
+  },
+  {
+    "id": "coldstone-birthday-2026",
+    "merchant": "COLD STONE 酷聖石冰淇淋",
+    "title": "當月壽星冰淇淋蛋糕／冰心捲折 NT$200",
+    "summary": "綁定會員於生日當月購買整顆冰淇淋蛋糕或冰心捲享折價 NT$200。",
+    "category": "cafe",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限綁定會員直營門市兌換，詳細限制請見官網。"
+    ],
+    "redemption": [
+      "請前往 COLD STONE 官網查看壽星蛋糕折扣規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.coldstone.com.tw/",
+    "tags": [
+      "冰淇淋",
+      "蛋糕",
+      "甜點",
+      "會員"
+    ]
+  },
+  {
+    "id": "haagendazs-birthday-2026",
+    "merchant": "Häagen-Dazs 哈根達斯",
+    "title": "LINE 會員當月壽星全品項 88 折",
+    "summary": "綁定官方 LINE 會員，生日當月獲發單次全品項 88 折券。",
+    "category": "cafe",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限綁定官方 LINE 會員，適用門市與品項請見官網。"
+    ],
+    "redemption": [
+      "請前往哈根達斯台灣官網確認最新會員生日禮。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.haagen-dazs.com.tw/",
+    "tags": [
+      "冰淇淋",
+      "甜點",
+      "蛋糕",
+      "會員"
+    ]
+  },
+  {
+    "id": "watsons-birthday-2026",
+    "merchant": "屈臣氏 Watsons",
+    "title": "寵i會員生日月 9 折、點金會員 85 折券",
+    "summary": "生日當月於 App 自動派發電子折價券，門市與網購皆可折抵。",
+    "category": "shopping",
+    "areas": [
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前完成寵i會員開卡，折抵上限與排除品項請見官網。"
+    ],
+    "redemption": [
+      "請前往屈臣氏官網確認寵i會員生日禮規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.watsons.com.tw/",
+    "tags": [
+      "美妝",
+      "藥妝",
+      "會員",
+      "折價券"
+    ]
+  },
+  {
+    "id": "cosmed-birthday-2026",
+    "merchant": "康是美 COSMED",
+    "title": "當月壽星 5 號消費點數 30 倍送",
+    "summary": "壽星會員於生日當月 5 號門市或網購消費享會員點數狂飆回饋。",
+    "category": "shopping",
+    "areas": [
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限康是美會員於指定日消費，回饋上限請見官網。"
+    ],
+    "redemption": [
+      "請前往康是美官網查看最新壽星點數回饋公告。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.cosmed.com.tw/",
+    "tags": [
+      "美妝",
+      "藥妝",
+      "點數",
+      "會員"
+    ]
+  },
+  {
+    "id": "poya-birthday-2026",
+    "merchant": "POYA 寶雅",
+    "title": "數位會員生日月贈 NT$250 生日購物金",
+    "summary": "下載寶雅 App 成為數位會員，生日當月領取購物金折抵券。",
+    "category": "shopping",
+    "areas": [
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限 POYA 寶雅數位會員，使用門檻請見官網說明。"
+    ],
+    "redemption": [
+      "請前往寶雅官網或 App 查看最新生日購物金規範。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.poya.com.tw/",
+    "tags": [
+      "生活百貨",
+      "美妝",
+      "購物金",
+      "會員"
+    ]
+  },
+  {
+    "id": "caesar-metro-metrobuffet-birthday-2026",
+    "merchant": "台北凱達・百宴自助餐廳",
+    "title": "兩人同行壽星半價，四人同行免餐費",
+    "summary": "當月壽星午晚餐享同行折扣與小蛋糕，生日當天加贈焗烤龍蝦。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星同行用餐，服務費與排除日請見官網公告。"
+    ],
+    "redemption": [
+      "請前往官方網站確認規定並透過訂位入口預約。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.caesarmetro.com/news-detail/2026BirthdayDining/",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing",
+    "validFrom": "2026-07-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "蛋糕",
+      "龍蝦",
+      "壽星免費",
+      "半價"
+    ],
+    "branches": [
+      {
+        "name": "百宴自助餐廳",
+        "city": "臺北市",
+        "district": "萬華區",
+        "address": "臺北市萬華區艋舺大道167號",
+        "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
+      }
+    ]
+  },
+  {
+    "id": "caesar-metro-jiayan-birthday-2026",
+    "merchant": "台北凱達・家宴中餐廳",
+    "title": "生日當月每桌招待壽桃與時蔬",
+    "summary": "當月壽星持證件到店慶生，每桌招待壽桃及季節時蔬。",
+    "category": "dining",
+    "cuisine": "chinese",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星到店用餐，詳細規則請見官網公告。"
+    ],
+    "redemption": [
+      "請前往官方網站確認最新辦法並線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.caesarmetro.com/news-detail/2026BirthdayDining/",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing",
+    "validFrom": "2026-07-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "壽桃",
+      "聚餐",
+      "生日禮"
+    ],
+    "branches": [
+      {
+        "name": "家宴中餐廳",
+        "city": "臺北市",
+        "district": "萬華區",
+        "address": "臺北市萬華區艋舺大道167號",
+        "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
+      }
+    ]
+  },
+  {
+    "id": "jr-metropolitan-brilliant-birthday-2026",
+    "merchant": "JR 東日本大飯店台北・鉑麗安",
+    "title": "四人以上同行，當月壽星免餐費",
+    "summary": "午、晚自助餐四人以上同行，招待一位當月壽星免餐費。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限四人以上同行，服務費與年底排除日請見官網。"
+    ],
+    "redemption": [
+      "請前往官網確認最新條件並提前預約。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://taipei.metropolitan.tw/whatsnew/BirthdayPromotion_delicious_brilliant.html",
+    "bookingURL": "https://inline.app/booking/-MxgmQDOOfYYerJ9JJ0p:inline-live-2/-MxgmQS49yNnAJdqPV7n",
+    "validThrough": "2026-12-30",
+    "tags": [
+      "吃到飽",
+      "聚餐",
+      "四人",
+      "壽星免費"
+    ],
+    "branches": [
+      {
+        "name": "Brilliant 鉑麗安全日餐廳",
+        "city": "臺北市",
+        "district": "中山區",
+        "address": "臺北市中山區南京東路三段133號",
+        "bookingURL": "https://inline.app/booking/-MxgmQDOOfYYerJ9JJ0p:inline-live-2/-MxgmQS49yNnAJdqPV7n"
+      }
+    ]
+  },
+  {
+    "id": "shangri-la-far-eastern-cafe-birthday",
+    "merchant": "台北遠東香格里拉・遠東 Café",
+    "title": "生日當天 8 折、當月 85 折",
+    "summary": "符合同行人數條件，同桌親友同享折扣，當月不限次數。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須提前預訂並符合成人人數門檻，詳情請見官網。"
+    ],
+    "redemption": [
+      "請前往官網查詢完整條款並預約用餐。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://tpe.fareasternhotel.com.tw/tc/news-detail/10/",
+    "bookingURL": "https://hq.hero-cloud.com/accounts/shangrilagroup/chi/tms/booking/main/url:tpe_cafe_at_far_eastern",
+    "tags": [
+      "吃到飽",
+      "下午茶",
+      "蛋糕",
+      "生日當日",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "遠東 Café",
+        "city": "臺北市",
+        "district": "大安區",
+        "address": "臺北市大安區敦化南路二段201號6樓",
+        "sourceURL": "https://www.shangri-la.com/tc/taipei/fareasternplazashangrila/dining/restaurants/cafe-at-far-eastern/",
+        "bookingURL": "https://hq.hero-cloud.com/accounts/shangrilagroup/chi/tms/booking/main/url:tpe_cafe_at_far_eastern"
+      }
+    ]
+  },
+  {
+    "id": "caesar-banqiao-jiayan-birthday",
+    "merchant": "板橋凱撒・家宴中餐廳",
+    "title": "當月壽星指定單點 85 折",
+    "summary": "當月壽星出示證件享指定小吃單點與飲品 85 折。",
+    "category": "dining",
+    "cuisine": "chinese",
+    "areas": [
+      "新北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "適用指定菜單並另計服務費，排除條件請見官網。"
+    ],
+    "redemption": [
+      "請前往官網確認最新規則並線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://banqiao.caesarpark.com.tw/news-detail/0__36/",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-park-hotel-banqiao-jiayan/reserve/landing",
+    "tags": [
+      "粵菜",
+      "折扣",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "家宴中餐廳",
+        "city": "新北市",
+        "district": "板橋區",
+        "address": "新北市板橋區縣民大道二段8號",
+        "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-park-hotel-banqiao-jiayan/reserve/landing"
+      }
+    ]
+  },
+  {
+    "id": "fullon-fulong-arcadia-birthday-2026",
+    "merchant": "福隆福容・田園西餐廳",
+    "title": "當月壽星晚間自助餐半價",
+    "summary": "福容家會員當月壽星內用晚間自助餐享本人 5 折。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "新北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限福容家會員本人，詳細條款依飯店官網公告。"
+    ],
+    "redemption": [
+      "請前往福隆福容官網確認訂位與活動細則。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/news-detail/birthday-2026/",
+    "validFrom": "2026-01-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "晚餐",
+      "半價",
+      "會員"
+    ],
+    "branches": [
+      {
+        "name": "田園西餐廳",
+        "city": "新北市",
+        "district": "貢寮區",
+        "address": "新北市貢寮區福隆里福隆街41號",
+        "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/restaurant-detail/arcadiacafe/"
+      }
+    ]
+  },
+  {
+    "id": "fullon-fulong-dimsum-birthday-2026",
+    "merchant": "福隆福容・福粵樓",
+    "title": "當月壽星滿千贈豬腳長壽麵線",
+    "summary": "福容家會員生日當月消費滿 NT$1,000 贈豬腳長壽麵線。",
+    "category": "dining",
+    "cuisine": "chinese",
+    "areas": [
+      "新北市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限福容家會員本人，詳細規定請見官網公告。"
+    ],
+    "redemption": [
+      "請前往福隆福容官網確認用餐與兌換方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/news-detail/birthday-2026/",
+    "validFrom": "2026-01-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "豬腳",
+      "麵線",
+      "會員",
+      "贈品"
+    ],
+    "branches": [
+      {
+        "name": "福粵樓",
+        "city": "新北市",
+        "district": "貢寮區",
+        "address": "新北市貢寮區福隆里福隆街41號",
+        "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/restaurant-detail/dimsum/"
+      }
+    ]
+  },
+  {
+    "id": "rododo-birthday-keelung-ai2",
+    "merchant": "肉多多火鍋・基隆愛二店",
+    "title": "當月壽星獲贈生日肉蛋糕",
+    "summary": "樂多多 App 會員生日當月內用贈生日肉蛋糕一份。",
+    "category": "dining",
+    "cuisine": "hotpot",
+    "areas": [
+      "基隆市",
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限樂多多 App 會員，實際品項與條件請見官網。"
+    ],
+    "redemption": [
+      "請前往肉多多官網確認生日券與線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.twrododo.com/news_detail/19",
+    "bookingURL": "https://booking.twledodo.com/rododo/tw/",
+    "tags": [
+      "肉蛋糕",
+      "會員",
+      "生日禮",
+      "火鍋"
+    ],
+    "branches": [
+      {
+        "name": "基隆愛二店",
+        "city": "基隆市",
+        "district": "仁愛區",
+        "address": "基隆市仁愛區愛二路65號2樓",
+        "sourceURL": "https://www.twrododo.com/branch/all/1",
+        "bookingURL": "https://booking.twledodo.com/rododo/tw/"
+      }
+    ]
+  },
+  {
+    "id": "akafuji-keelung-birthday",
+    "merchant": "赤富士日式燒肉鍋物・基隆店",
+    "title": "當月壽星本人 85 折",
+    "summary": "當月壽星出示實體證件享本人餐費 85 折。",
+    "category": "dining",
+    "cuisine": "barbecue",
+    "areas": [
+      "基隆市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星本人並另計服務費，詳情請見官方訂位頁。"
+    ],
+    "redemption": [
+      "請前往官方訂位頁確認規則並預約。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://booking.menushop.tw/akafuji2000",
+    "bookingURL": "https://booking.menushop.tw/akafuji2000",
+    "tags": [
+      "燒肉",
+      "吃到飽",
+      "折扣",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "基隆店",
+        "city": "基隆市",
+        "district": "中正區",
+        "address": "基隆市中正區義二路2巷23號",
+        "bookingURL": "https://booking.menushop.tw/akafuji2000"
+      }
+    ]
+  },
+  {
+    "id": "fullon-a8-tianyuan-2026",
+    "merchant": "福容桃園機捷 A8・田園西餐廳",
+    "title": "兩人同行一位半價，四人一位免餐費",
+    "summary": "福容家會員當月壽星於指定週末午晚餐享同行折扣。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "桃園市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限福容家會員與成人同行，詳細餐期與排除日請見官網。"
+    ],
+    "redemption": [
+      "請前往官網查看完整公告並線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.fullon-hotels.com.tw/a8/tw/news-detail/5041/",
+    "bookingURL": "https://inline.app/booking/-OUh4O8c0fVSPFhkLSrr:inline-live-3",
+    "validFrom": "2026-01-01",
+    "validThrough": "2026-12-30",
+    "tags": [
+      "吃到飽",
+      "聚餐",
+      "會員",
+      "週末"
+    ],
+    "branches": [
+      {
+        "name": "田園西餐廳・福容桃園機捷 A8",
+        "city": "桃園市",
+        "district": "龜山區",
+        "address": "桃園市龜山區復興一路2號5樓"
+      }
+    ]
+  },
+  {
+    "id": "lakeshore-hsinchu-steak-birthday-2026",
+    "merchant": "煙波新竹都會館・經典牛排館",
+    "title": "生日月吃晚餐送下次用牛排套餐券",
+    "summary": "兩人以上點用主餐，壽星獲贈下次晚餐 8oz 紐約客套餐券。",
+    "category": "dining",
+    "cuisine": "steak",
+    "areas": [
+      "新竹市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "須兩人以上同行且提前訂位註記，詳見官網。"
+    ],
+    "redemption": [
+      "請前往煙波新竹都會館官網確認規則並訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://metropolis.lakeshore.com.tw/latest-news/dining-offers/2025_birthday/",
+    "bookingURL": "https://lihi1.com/pTCHw",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "牛排",
+      "晚餐",
+      "贈券",
+      "證件"
+    ],
+    "branches": [
+      {
+        "name": "經典牛排館・煙波新竹都會館",
+        "city": "新竹市",
+        "district": "東區",
+        "address": "新竹市東區民生路177號"
+      }
+    ]
+  },
+  {
+    "id": "sheraton-hsinchu-feast-month-2026",
+    "merchant": "新竹豐邑喜來登・盛宴自助餐廳",
+    "title": "三位成人同行，當月壽星半價",
+    "summary": "三位以上成人享午晚餐，一位當月壽星享餐費 5 折。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "新竹縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限三位以上成人午晚餐並提前訂位，排除日請見官網。"
+    ],
+    "redemption": [
+      "請前往新竹喜來登官網確認條件並預約。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.sheraton-hsinchu.com/zh-tw/websev?cat=news&id=775",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/sheraton-hsinchu-feast/reserve/message?utm_source=hotel",
+    "validFrom": "2026-01-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "半價",
+      "證件",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "盛宴自助餐廳・新竹豐邑喜來登",
+        "city": "新竹縣",
+        "district": "竹北市",
+        "address": "新竹縣竹北市光明六路東一段265號2樓"
+      }
+    ]
+  },
+  {
+    "id": "sheraton-hsinchu-feast-day-2026",
+    "merchant": "新竹豐邑喜來登・盛宴自助餐廳",
+    "title": "生日當天三位成人同行，壽星免餐費",
+    "summary": "生日當天獨享 85 折、兩人 7 折、三人以上同行壽星免餐費。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "新竹縣"
+    ],
+    "window": "生日當日",
+    "eligibility": [
+      "限午晚餐並提前一天訂位，詳情請見官網。"
+    ],
+    "redemption": [
+      "請前往新竹喜來登官網查看方案並線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.sheraton-hsinchu.com/zh-tw/websev?cat=news&id=775",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/sheraton-hsinchu-feast/reserve/message?utm_source=hotel",
+    "validFrom": "2026-01-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "免餐費",
+      "證件",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "盛宴自助餐廳・新竹豐邑喜來登",
+        "city": "新竹縣",
+        "district": "竹北市",
+        "address": "新竹縣竹北市光明六路東一段265號2樓"
+      }
+    ]
+  },
+  {
+    "id": "windsor-taichung-cafe-birthday-2026",
+    "merchant": "裕元花園酒店・溫莎咖啡廳",
+    "title": "四位成人同行，當月壽星免餐費",
+    "summary": "四人同行午晚餐招待一位當月壽星免費。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺中市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限四人成人同行，服務費與排除日請見官網。"
+    ],
+    "redemption": [
+      "請前往裕元花園酒店官網查詢規定並訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.windsortaiwan.com/tw/news/article/DfC5c84877367377",
+    "bookingURL": "https://www.tablecheck.com/zh-TW/windsor-hotel-taichung-windsor-cafe/reserve/landing",
+    "validFrom": "2026-01-02",
+    "validThrough": "2026-12-30",
+    "tags": [
+      "吃到飽",
+      "免餐費",
+      "證件",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "溫莎咖啡廳・裕元花園酒店",
+        "city": "臺中市",
+        "district": "西屯區",
+        "address": "臺中市西屯區臺灣大道四段610號"
+      }
+    ]
+  },
+  {
+    "id": "wyndham-sunmoonlake-gourmet-birthday",
+    "merchant": "日月潭力麗溫德姆・饗沐全日自助餐廳",
+    "title": "兩人同行壽星半價、四人免餐費",
+    "summary": "當月壽星與成人同行，依人數享壽星 5 折或免餐費。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "南投縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星與成人同行，適用餐期與細則請見官網。"
+    ],
+    "redemption": [
+      "請前往日月潭溫德姆官網確認活動內容。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://wyndhamsunmoonlake.com/birthday-dining-offer-sun-moon-lake/",
+    "bookingURL": "https://inline.app/booking/-Nlzzb5cgAPhgtULwrbG:inline-live-3/-Nm-d103jTlo6KhUFyIQ",
+    "tags": [
+      "吃到飽",
+      "日月潭",
+      "晚餐",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "饗沐全日自助餐廳・力麗溫德姆",
+        "city": "南投縣",
+        "district": "魚池鄉",
+        "address": "南投縣魚池鄉中正路312號"
+      }
+    ]
+  },
+  {
+    "id": "hsin-hotel-chiayi-birthday-2026",
+    "merchant": "新悦花園酒店・頤粵軒",
+    "title": "當日壽星 85 折，當月壽星 9 折",
+    "summary": "嘉義粵菜聚餐享壽星折扣，預約再贈壽桃與回饋券。",
+    "category": "dining",
+    "cuisine": "chinese",
+    "areas": [
+      "嘉義市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當日或當月壽星，完整條件請見飯店官網。"
+    ],
+    "redemption": [
+      "請前往新悦花園酒店官網查看詳情並訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.hsinhotel.com.tw/news-detail/457/",
+    "bookingURL": "https://i.hsinhotel.com.tw/xYBfH",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "粵菜",
+      "港點",
+      "回饋券",
+      "聚餐"
+    ],
+    "branches": [
+      {
+        "name": "頤粵軒・新悦花園酒店",
+        "city": "嘉義市",
+        "district": "東區",
+        "address": "嘉義市東區後湖里保順路69號2樓",
+        "sourceURL": "https://www.hsinhotel.com.tw/banquet-detail/41/"
+      }
+    ]
+  },
+  {
+    "id": "royal-tainan-gancui-birthday-2026",
+    "merchant": "台南老爺行旅・甘粹餐廳",
+    "title": "四人同行折抵一份主餐，再送回訪券",
+    "summary": "當月壽星四人同行折抵最低價主餐，另贈回訪 8 折券。",
+    "category": "dining",
+    "cuisine": "western",
+    "areas": [
+      "臺南市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星四人同行，國定假日排除詳見官網。"
+    ],
+    "redemption": [
+      "請前往台南老爺行旅官網查看規定並訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.hotelroyal.com.tw/zh-tw/tainan/Promotions/5559",
+    "bookingURL": "https://lihi2.com/aJVIz",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "主餐",
+      "四人同行",
+      "證件",
+      "回訪券"
+    ],
+    "branches": [
+      {
+        "name": "甘粹餐廳・台南老爺行旅",
+        "city": "臺南市",
+        "district": "東區",
+        "address": "臺南市東區中華東路一段368號"
+      }
+    ]
+  },
+  {
+    "id": "grand-hotel-kaohsiung-wanfu-birthday-2026",
+    "merchant": "高雄圓山大飯店・萬福中餐廳",
+    "title": "當月壽星享主廚特製點心",
+    "summary": "當月壽星本人到店用餐招待主廚特製點心一份。",
+    "category": "dining",
+    "cuisine": "chinese",
+    "areas": [
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星本人用餐，詳情請見高雄圓山官網。"
+    ],
+    "redemption": [
+      "請前往高雄圓山官網確認訂位與活動說明。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.grand-hotel.org/TW/official/news-detail.aspx?gh=KH&id=2471",
+    "validFrom": "2026-01-03",
+    "validThrough": "2026-12-30",
+    "tags": [
+      "中餐",
+      "點心",
+      "用餐贈禮"
+    ],
+    "branches": [
+      {
+        "name": "萬福中餐廳・高雄圓山大飯店",
+        "city": "高雄市",
+        "district": "鳥松區",
+        "address": "高雄市鳥松區圓山路2號"
+      }
+    ]
+  },
+  {
+    "id": "chuangtang-jiaoxi-birthday-2026",
+    "merchant": "川湯春天旗艦館・享享自助百匯",
+    "title": "當月壽星自助晚餐優惠價 NT$1,180",
+    "summary": "礁溪享享自助百匯提供當月壽星專屬晚餐優惠價（含服務費）。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "宜蘭縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限當月壽星預訂指定自助晚餐，詳見官網。"
+    ],
+    "redemption": [
+      "請前往川湯春天官網查詢活動與預訂電話。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-22",
+    "sourceURL": "https://www.chuang-tang.com.tw/2026birthday-special/",
+    "validFrom": "2026-03-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "礁溪",
+      "晚餐",
+      "固定優惠價"
+    ],
+    "branches": [
+      {
+        "name": "享享自助百匯・川湯春天旗艦館",
+        "city": "宜蘭縣",
+        "district": "礁溪鄉",
+        "address": "宜蘭縣礁溪鄉中山路二段218號2樓",
+        "sourceURL": "https://www.chuang-tang.com.tw/restaurant/"
+      }
+    ]
+  },
+  {
+    "id": "lakeshore-hualien-mola-birthday-2026",
+    "merchant": "煙波花蓮館・慕拉西餐廳",
+    "title": "當月壽星與親友共享輕饗晚餐優惠",
+    "summary": "輕饗自助晚餐 NT$399 起，壽星與親友最多四位同享。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "花蓮縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限指定平日晚餐，服務費與細則請見官網。"
+    ],
+    "redemption": [
+      "請前往煙波花蓮館官網確認規範並線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://hualien.lakeshore.com.tw/latest-news/dining-offers/lightbuffet/",
+    "bookingURL": "https://inline.app/booking/-NGo07iLdtsk8xoZ1mpN:inline-live-3/-NGo07wQksFG6GW4Olev",
+    "validFrom": "2026-09-01",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "暖鍋",
+      "晚餐",
+      "證件"
+    ],
+    "branches": [
+      {
+        "name": "慕拉西餐廳・煙波花蓮館",
+        "city": "花蓮縣",
+        "district": "花蓮市"
+      }
+    ]
+  },
+  {
+    "id": "lemeridien-hualien-latest-recipe-birthday-2026",
+    "merchant": "花蓮潔西艾美・探索廚房",
+    "title": "當月壽星早午餐或自助晚餐 8 折",
+    "summary": "指定餐期由當月壽星本人享餐費 8 折優惠。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "花蓮縣"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "限指定早午餐或晚餐時段，詳情請見官網。"
+    ],
+    "redemption": [
+      "請前往花蓮潔西艾美官網確認最新壽星方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.lemeridien-hualien-resort.com/news/77",
+    "bookingURL": "https://inline.app/booking/-O0781-QWyHLKpZXBtwX:inline-live-3/-O0781C1kSlupSHXZR6I",
+    "validThrough": "2026-12-31",
+    "tags": [
+      "吃到飽",
+      "早午餐",
+      "晚餐",
+      "證件"
+    ],
+    "branches": [
+      {
+        "name": "探索廚房・花蓮潔西艾美",
+        "city": "花蓮縣",
+        "district": "花蓮市",
+        "address": "花蓮縣花蓮市中正路599號",
+        "sourceURL": "https://www.lemeridien-hualien-resort.com/dining/latest-recipe"
+      }
+    ]
+  },
+  {
+    "id": "sheraton-taitung-alihai-birthday-2026",
+    "merchant": "台東桂田喜來登・阿力海百匯",
+    "title": "當日壽星自助晚餐 75 折",
+    "summary": "生日當天本人享用自助晚餐享 75 折優惠。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "臺東縣"
+    ],
+    "window": "生日當日",
+    "eligibility": [
+      "限生日當日成人晚餐，詳細規則請見飯店官網。"
+    ],
+    "redemption": [
+      "請前往台東桂田喜來登官網確認最新公告。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.sheraton-taitung.com/news-detail/307/",
+    "tags": [
+      "吃到飽",
+      "晚餐",
+      "證件",
+      "當日限定"
+    ],
+    "branches": [
+      {
+        "name": "阿力海百匯自助餐廳・台東桂田喜來登",
+        "city": "臺東縣",
+        "district": "臺東市",
+        "address": "臺東縣臺東市正氣路316號1樓"
+      }
+    ]
+  },
+  {
+    "id": "fourpoints-penghu-eatery-birthday",
+    "merchant": "澎湖福朋喜來登・宜客樂海港百匯",
+    "title": "生日前後七天壽星半價、同行 9 折",
+    "summary": "成人壽星於生日前後一週與同行親友享半價與 9 折禮遇。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "areas": [
+      "澎湖縣"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "限生日前後七天並提前預約，排除日與公休日請見官網。"
+    ],
+    "redemption": [
+      "請前往澎湖福朋喜來登官網確認條款並訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://www.fourpoints-penghu.com/news_content768.html",
+    "bookingURL": "https://inline.app/booking/-LzvASTPoyfjgSYcEUYy:inline-live-1/-LzvASXJqw5dgJVEWQMl",
+    "tags": [
+      "吃到飽",
+      "海鮮",
+      "離島",
+      "證件"
+    ],
+    "branches": [
+      {
+        "name": "宜客樂海港百匯自助餐廳・澎湖福朋喜來登",
+        "city": "澎湖縣",
+        "district": "馬公市",
+        "address": "澎湖縣馬公市新店路197號3樓",
+        "sourceURL": "https://www.fourpoints-penghu.com/restaurant_2.html"
+      }
+    ]
+  },
+  {
+    "id": "web-dzj43p",
+    "merchant": "Yahoo新聞",
+    "title": "11月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星優惠一次看！",
+    "summary": "網路自動收錄：11月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星優惠一次看！（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "臺北市",
+      "臺中市",
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMilARBVV95cUxPbi01ZEl2aFVGX0RsYVliSlBRdDgyXzBrUnZ6TUdsNTBJZ0tzSkF3LXdKT19oMDlyUHFzV2V2REtMWFg3UXVGWVBfSS1hTEZjLVQxelhQYTdvWTVxYjBlVmYxc2Z2V0ZocEI0TGhDd2VzSUdtN3JGSWY5V1R6d1FaM1R1OUdnWE1OcWlxVGltWTNkOWR3U0VZelh5LTdBQnBUZTR0dUlKOXVYRUtXZEtaZjlaMVhDSm1aUjVIanZjV3A5NHlvdGpOZWZ5UW50cmFhUm1JRENBSEk0WFQyd01qX2p2d05adEk0ZFNBRURlR3pUTkM3VWgwNTctSkV5UWI1bUhGRU9RUDltMkl2dUFfbjk5Wjg4Z3dGV1FPUVdjOGJJZV83TXJCdFVKdVNmSnlYNE1teFFGR0UzWFZ3cEI4QW9NLW5MRzhMRDZVdmRwSy10UGRuQ0NjLVJCWk52UDJvcFZidVFMcmExZ1VHN2dhZl9NcHp0Skc5bEVEZ3F1cVdyUTlpMjJtelRKVGhJQnBSbG8tdExVWEs5VlliUi14X05sNFQ4SlU5b2FqbEp0WEJBZmszUFBJenI1MXV0RkFmZF92cjRsVHpiQThxM3FPUWVvek9mLW52Z2hKR24yUVJpUmYxbGl5ZWlmSnlWellGZWNsejFDcGJ3R0J3a1F1blU4ajRrbVdKQVdQVEVHOHJfLXJs?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-i1oj1j",
+    "merchant": "Storm.mg",
+    "title": "快拿身分證！「對中英文數字」送龍蝦、生日送牛排海鮮、免費吃到飽，11 月全台餐廳優惠一覽",
+    "summary": "網路自動收錄：快拿身分證！「對中英文數字」送龍蝦、生日送牛排海鮮、免費吃到飽，11 月全台餐廳優惠一覽（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uMDNoa1h3ZHZ0Xzl1TEk4S010QmRtbUY4MjAwTzUxRlJ3eXRzYzB1NmZiRkxzaWdTcFE1cnZLektrRzlUYlpybnBTUGtpa2pS?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-168obry",
+    "merchant": "TVBS 女人我最大",
+    "title": "11月生日優惠！2026壽星優惠：幾歲送幾隻蝦、饗饗、島語、王品、旭集等優惠一次看",
+    "summary": "網路自動收錄：11月生日優惠！2026壽星優惠：幾歲送幾隻蝦、饗饗、島語、王品、旭集等優惠一次看（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpTGdxRm0xSy1vcUxvTE9fdkZZU21fRmV5Tm5iWDM5NDRtdVphVmkxMk84M1NrSnRnbm9vUV9McW0wT05INHk4dDdXVlpiLUplU3VF?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-10yzn68",
+    "merchant": "輕旅行",
+    "title": "2026年8月壽星生日餐廳優惠！火鍋、燒烤、吃到飽，90+餐廳生日優惠一覽",
+    "summary": "網路自動收錄：2026年8月壽星生日餐廳優惠！火鍋、燒烤、吃到飽，90+餐廳生日優惠一覽（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXS2lRVUxjbmdhTEgzekx5Rm5PSk1yY1BXakh4VmMtQ2dJTjJGcC1fZ0w4c1RVN3RISGszUEtfa2pDbGptUzAtNkRIMDYtQQ?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-31n8co",
+    "merchant": "BEAUTY美人圈",
+    "title": "買一送一！7月生日優惠餐廳：飯店吃到飽免費、夏慕尼、西堤、王品、饗饗都有壽星優惠",
+    "summary": "網路自動收錄：買一送一！7月生日優惠餐廳：飯店吃到飽免費、夏慕尼、西堤、王品、饗饗都有壽星優惠（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DWlR6UkYzeFl4SURhRkdEaUR3M3RpejlObWJ1SXBxRkZtQXc2NTU5ZnNfUWp0NldhX09fb0xMVDhudmZta19iTTFtQnDSAVJBVV95cUxNTGs0UUJSQzZ1b3VXMm4xakhYYWh4YWhZSjgxbWpmalBHaGlUYXlrazhab2N3eDhZVDVVaUVTdmw3ZG0wQnZxb2dJdkRueGlJZlpn?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-5u6sns",
+    "merchant": "網路溫度計 DailyView",
+    "title": "2026生日優惠：燒肉5折、飯店升等、吃到飽免費 精選最有感的壽星好康｜熱門話題",
+    "summary": "網路自動收錄：2026生日優惠：燒肉5折、飯店升等、吃到飽免費 精選最有感的壽星好康｜熱門話題（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95SGlYQ0ZQQmxLQ1pmZ0ZSaEEzZ0ZxS3pXWlE2UUNlQUNlZ0VrWjlNVE40TVYzUnFxX2N2LUR6YWRCSzJkTTFKTWtTVEFENlVkbUZV?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-15dzygo",
+    "merchant": "食尚玩家",
+    "title": "2026生日優惠懶人包30間！壽星５折、牛肋條龍蝦免費送，燒肉火鍋吃到飽都有",
+    "summary": "網路自動收錄：2026生日優惠懶人包30間！壽星５折、牛肋條龍蝦免費送，燒肉火鍋吃到飽都有（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtblZ4TmxYWXlzN2pDeGJHUnE4TnRQR0ZLWll0RkJBRnNFT2xHNUwzNDJTVTQ4dmlHNnJCRDlEelRUUjBiU2gxTGpSUHQ0OExwTkZGaQ?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-c7fz6a",
+    "merchant": "BEAUTY美人圈",
+    "title": "買一送一！5月生日優惠餐廳：飯店吃到飽免費，旭集、饗饗、聚、王品牛排皆優惠",
+    "summary": "網路自動收錄：買一送一！5月生日優惠餐廳：飯店吃到飽免費，旭集、饗饗、聚、王品牛排皆優惠（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51Ymp6dFBaVkowTEQxcW5YSkVTZms1N1UyX2g5RnNTREFJSHJURjZvTEJMUEdSWWdTcVV6TjFXcGUtV0t5aVFPZE5GblHSAVJBVV95cUxOeUxtOEZ0NU5tRXNtY19CMWlBRmpHYzFoVUI4TzVpeXE1Z0ZXYV9ENERSSmhvNjNaOGZ6NlNBTDAyQU84MlZXWTZMdEtKdEhyYVBR?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-kgv4zi",
+    "merchant": "輕旅行",
+    "title": "2026年壽星生日住宿優惠！各家飯店住宿一次看，壽星們準備出門玩",
+    "summary": "網路自動收錄：2026年壽星生日住宿優惠！各家飯店住宿一次看，壽星們準備出門玩（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbmJCMllzUzd0OEFQUXd2MnlSblpUeFdUSWFyaWFJMk5ndDBfVVN1bkhSOTdqX2JZN1dkSjBZYjNnN05rcUpfZDg4aHRqZw?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-1wzh8cv",
+    "merchant": "BEAUTY美人圈",
+    "title": "買一送一！3月生日優惠餐廳：免費開吃飯店吃到飽、王品牛排、聚、旭集、饗饗都有優惠",
+    "summary": "網路自動收錄：買一送一！3月生日優惠餐廳：免費開吃飯店吃到飽、王品牛排、聚、旭集、饗饗都有優惠（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96ekJYYWQxZDZXYlVEeDlKQWZiSlJrNklYd2ZrV3diVzl2SXN6VDJzQk9IMFlVc0R5b2dDN3VnRlhWODlTYTFLMnVFcU7SAVJBVV95cUxOcFVieGY2SlZiaHdGcFRES25uN2pRWVFsNWVveHV2UE5mV3JKemRtLUlLSXpxNGdQZmhVakNWd1B3YzBULXF2NWx0SlI2SU04ZFl3?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-qz8w5c",
+    "merchant": "TVBS新聞",
+    "title": "6月壽星別錯過！54家餐廳「生日優惠」一次看 這家免費吃",
+    "summary": "網路自動收錄：6月壽星別錯過！54家餐廳「生日優惠」一次看 這家免費吃（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14Wk1rT19MNGRUZnUzNDlWZ3FUa0RVVFZUeUFUVTlzYnpPWVZiTWoyZndUaVE1djNQbGtHYzVqNHFka3pDcEszSTR6Ukc0QQ?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-ue3klw",
+    "merchant": "TVBS新聞",
+    "title": "10月壽星別錯過！Buffet最高免費、火鍋5折 多家名店送優惠",
+    "summary": "網路自動收錄：10月壽星別錯過！Buffet最高免費、火鍋5折 多家名店送優惠（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BSUZwb3dOTmtRT2tKZUhjbGVqZTY1eC1rXzhQLXBGTGpPSEM4SzdLWlJzLXFZdHpHLWVyQmcxeURkSndEM05waGV1LU51c2xz?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-dccsy5",
+    "merchant": "電腦王阿達",
+    "title": "不用再手動搜尋！「生日優惠 App」用 AI 幫你找全台當月壽星優惠",
+    "summary": "網路自動收錄：不用再手動搜尋！「生日優惠 App」用 AI 幫你找全台當月壽星優惠（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGZkxaTEJtSWZVLWJBMUp0ejY0ZGM1QjJBbGJWZS1fVWY5VTd4ZEkzNGl3R3BHZGFjSjV6T2pjdVBMSWR4T1ROSUFaNjVKYXFoYXc?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-1m8v59n",
+    "merchant": "風傳媒",
+    "title": "3月生日優惠餐廳推薦》火鍋幾歲送幾隻蝦、吃到飽直接半價，王品集團/三商/瓦城...39 家餐飲一次看",
+    "summary": "網路自動收錄：3月生日優惠餐廳推薦》火鍋幾歲送幾隻蝦、吃到飽直接半價，王品集團/三商/瓦城...39 家餐飲一次看（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jTnFRVnpoR1Z1Tk90VkNtNGRadk1JcVBsd2hfZ3ZfaG5pSmRxYUNvTWNmUVNMSGpRV29Mc2VKV0FjSEVITGZUa2lVd1hSTDJV?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-nljvl3",
+    "merchant": "Yahoo新聞",
+    "title": "1月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星好康優惠一次看！",
+    "summary": "網路自動收錄：1月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星好康優惠一次看！（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "臺北市",
+      "臺中市",
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQNFVzN1dHakQ1NVNTSHRPQWV2QXFyLVN2VVNQZ3cyOTZOblJCY29BSFZLXzdFNTdpMllSbmQ3YjFxb1JoYjl2Q3FwMFVFamV0Q1kyS2pUQWpKQzBDdlM3cmVrb1VYTFZrRm9WVlVIS3BhZlB3QmFERGJfVDdwd050elJrN0V2WjB4QWp5SDNtRGx5RGtKZ1NTQnF5VDZoUGtVWC04ZXRIanp5aGZkZVB1TTJ1WFRnT2tMYkVpNDZwelpBYXJiOTBmTkl6MVdIRl8zWmVTQmYyWkxvQTd2am5meGJxemE5ME51a1VXTGZ3enF6bDJzUUxWUlFZWWg4RnhLSG11UWFoWFRRbm13MEQwVlRMZ0pwZ1F4TEZRZUJkczdfdUNWWmQ3dkp1a1NkY180SWxfUi1KQ2VMZlFIM0ZTTjNhSnVzd1hsblZ3enpoaC1qUmVOU0ZOd3dUa2lsVkFnYzNaNkRRNkFmelR3TGplQ3JEVGFYc3BFanA1NWNHZERUZnJrWFBENmR4YWR2Qk1wV1ZYdml5Tnd1ekJSdUxIcVNuSGRoUFNCUWJYSmxZWEgzcFJwRnJwYkVXS1A2MWxUdXE0cGJFRlh5dUpyVGN5MkJVOXdscVdjeW1kTW5lWUtYT1lrSTdFS01WX1YxdTgzSG9SQzVhS2hyanBXT200UDlPZ3NnWnV3RnFqQXdHTHFNZnk4THc5b3BhVF9yNGdjamJzdU1aYnVuRE0?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-fcb955",
+    "merchant": "輕旅行",
+    "title": "2026年8月壽星生日派對優惠｜玩樂懶人包：KTV包場、遊樂園、密室逃脫折扣總整理！",
+    "summary": "網路自動收錄：2026年8月壽星生日派對優惠｜玩樂懶人包：KTV包場、遊樂園、密室逃脫折扣總整理！（完整內容請點開跳轉來源網站）。",
+    "category": "experience",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LeldyeS1RLUV2X3VCVHJxVTNHc2xiNF9HR2NoRWZoQ2U3SlRkT3ZmOVRuY2dqanotc2Q4SXkwRmVBS2xndG9PRDBqSmdfdw?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "玩樂"
+    ]
+  },
+  {
+    "id": "web-8auy22",
+    "merchant": "BEAUTY美人圈",
+    "title": "買一送一！1月生日優惠餐廳：飯店吃到飽免費、王品阪前鐵板燒、饗饗、旭集都有優惠",
+    "summary": "網路自動收錄：買一送一！1月生日優惠餐廳：飯店吃到飽免費、王品阪前鐵板燒、饗饗、旭集都有優惠（完整內容請點開跳轉來源網站）。",
+    "category": "stay",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DWHFCVXFMTC1FRENWemxfUmdjT2ZSSmNQaHVYQkZvbHBISm95LU5aR3RaX1B4eWVHSzdZN2p4SVFjZVBTUE85djQ2emfSAVJBVV95cUxQNXhtaEFHNWx1Y1NKVXNVNTNxS0x4OHBMcnVCVHdMLUFGek9pRlpTd1NnN3NEbVk5cl9WcGtGek5ZQTBGb2xwMUNORE1vQmxtMk13?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "住宿"
+    ]
+  },
+  {
+    "id": "web-m4mn2l",
+    "merchant": "今周刊",
+    "title": "2026生日優惠懶人包／火鍋、燒烤、吃到飽、速食…連鎖餐飲壽星優惠整理，這間「幾歲生日就送幾隻蝦」",
+    "summary": "網路自動收錄：2026生日優惠懶人包／火鍋、燒烤、吃到飽、速食…連鎖餐飲壽星優惠整理，這間「幾歲生日就送幾隻蝦」（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1p3VHRRbUh3OTlkODhFUEpFT3RmYl9JVW9YNl96aDJNbnJsY3oyb0xKVUNxT1hqcUp2VTJNemRxY25SUG1xN3NxellDVVNrZzJIQWJieDJqbFZIZWpYUDQ2T1NJd3ZqZGZ3V0RtSURVeXFzR0dDZFFUdUJERFFCNw?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-xho0o7",
+    "merchant": "Yahoo新聞",
+    "title": "12月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星優惠一次看！",
+    "summary": "網路自動收錄：12月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星優惠一次看！（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "臺北市",
+      "臺中市",
+      "高雄市"
+    ],
+    "window": "生日當月",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMilARBVV95cUxPTlpOT2ppWWM1bVN2d2ZmTmdZRmFGZGxzbGxjR18xMnhseU8xWGtZRXBuZVNWTjV0OGFoRDZuU3JVNERrODlvdWpsZnVYdUUtWkJ3eWRUWmZhbWRVZWo1d0poNkhfZ3BVazRUeWpOOHBYeVBpcVBYbnlkQU01eGl5bDZfYWtEeXZZY2s3SXFZWnMtdnN1NXl3OFRESXVSSGM2aXA3OFlQc2pnM2dzTGRZc2FNSEcxbWQtZEE1Y3laNWI4TkZ5WTJvVzc4MnFlYktfTllyaEJNek04RHdSdzlyZjRsZ2dsRnNZTWxKLVYySU9NZkdqelJmYUVvZkYtRGFEczRZY3lhaDNnUnU3NFQyTy1qUFp6emJNWXNNTEZnbWlBY05VM1Q4NDBRZzhDTEtnemdHSHdSOWZHOGJGSXBCeHlnS1N5SFVuTnZhTDh4VlNyZzAtdlpLUVV1ampVWE9yY1VvSWhRMlh1TGVVaVAzR2gzVktISkhqR0h0WTN6dmZ0TzFFYUU1a2FhbjVaQUNOTG12UklZeVdUc2hmNjNvSXBNUFA4NVF3Q0EzY2xYUXh5WmtvVUF4VWtoYkFkYXVjUmZpOUtpOU8zZVJJZWc0dmVCZkdPV2pwWE5QVmdsWXVPTjFDM1N0eGRvR1k3R1ZGQ0sxU0FfVWhab3JMb0tCOXlLZXF2TmZFSFZTRXh6TE13YTZV?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  },
+  {
+    "id": "web-m0g7ss",
+    "merchant": "NOWnews今日新聞",
+    "title": "2026全台55大餐飲生日優惠！壽星免費吃buffet 送同歲數蝦、雞翅 | 美食旅遊 | 生活",
+    "summary": "網路自動收錄：2026全台55大餐飲生日優惠！壽星免費吃buffet 送同歲數蝦、雞翅 | 美食旅遊 | 生活（完整內容請點開跳轉來源網站）。",
+    "category": "dining",
+    "areas": [
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "詳細適用資格、時間與排除條款請跳轉第三方網站確認。"
+    ],
+    "redemption": [
+      "請點擊前往來源網站查看完整優惠內容與使用方式。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-11-30",
+    "sourceURL": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jRWd4ZkM5QmVHaG5tc3BRRHlWUU9qcWlFOW82Ym9NcEs3TVpTNEFGYVAtMHlMQ3RZT3ZzNm95bHRhVldTNnBucENGQnk?oc=5",
+    "tags": [
+      "網路更新",
+      "壽星優惠",
+      "餐飲"
+    ]
+  }
+]
