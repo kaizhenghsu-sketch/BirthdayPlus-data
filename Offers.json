@@ -179,7 +179,7 @@
       "請前往官網確認適用館別與點數回饋說明。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-11-30",
     "sourceURL": "https://www.skm.com.tw/MemberSilver",
     "tags": [
       "百貨",
@@ -218,14 +218,13 @@
       "請前往官網或開啟 MUJI passport App 查詢生日券。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-11-30",
     "sourceURL": "https://consumerservice.muji.tw/guide/1/6",
     "tags": [
       "會員",
       "居家",
       "文具"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "eslite-gold",
@@ -1567,7 +1566,7 @@
       "請前往官網確認最新條件並提前預約。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-11-30",
     "sourceURL": "https://taipei.metropolitan.tw/whatsnew/BirthdayPromotion_delicious_brilliant.html",
     "bookingURL": "https://inline.app/booking/-MxgmQDOOfYYerJ9JJ0p:inline-live-2/-MxgmQS49yNnAJdqPV7n",
     "validThrough": "2026-12-30",
@@ -1585,8 +1584,7 @@
         "address": "臺北市中山區南京東路三段133號",
         "bookingURL": "https://inline.app/booking/-MxgmQDOOfYYerJ9JJ0p:inline-live-2/-MxgmQS49yNnAJdqPV7n"
       }
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "shangri-la-far-eastern-cafe-birthday",
@@ -2149,8 +2147,7 @@
         "address": "宜蘭縣礁溪鄉中山路二段218號2樓",
         "sourceURL": "https://www.chuang-tang.com.tw/restaurant/"
       }
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "lakeshore-hualien-mola-birthday-2026",
@@ -2785,8 +2782,7 @@
       "和牛",
       "吃到飽",
       "王品"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "newmala-birthday",
@@ -3092,8 +3088,7 @@
       "牛排",
       "半自助",
       "饗賓"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "hanoktofu-birthday",
@@ -3157,8 +3152,7 @@
     "tags": [
       "韓式定食",
       "豆府"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "jmtbbq-birthday",
@@ -3255,8 +3249,7 @@
       "越式",
       "河粉",
       "豆府"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "verythai-birthday",
@@ -3284,8 +3277,7 @@
       "泰式",
       "餐酒",
       "瓦城"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "ricebar-birthday",
@@ -3317,8 +3309,7 @@
       "中式",
       "聚餐",
       "瓦城"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "1010xiang-birthday",
@@ -3350,8 +3341,7 @@
       "湘菜",
       "聚餐",
       "瓦城"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "bheartnoodles-birthday",
@@ -3383,8 +3373,7 @@
     "tags": [
       "泰式拉麵",
       "瓦城"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "kanpaiclassic-birthday",
@@ -3671,8 +3660,7 @@
       "麻辣鍋",
       "肉蛋糕",
       "當日9折"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "orissic-hotpot-birthday",
@@ -3704,8 +3692,7 @@
     "tags": [
       "個人鍋",
       "這一鍋"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "chagether-bbq-birthday",
@@ -4088,8 +4075,7 @@
       "美式",
       "精釀啤酒",
       "聚餐"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "syabuyo-birthday",
@@ -5123,8 +5109,7 @@
       "頂級牛排",
       "約會",
       "慶生"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "lawrys-birthday",
@@ -5446,8 +5431,7 @@
       "吃到飽",
       "台中",
       "長榮"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "splendor-taichung-birthday",
@@ -5680,8 +5664,7 @@
       "礁溪",
       "一泊二食",
       "蛋糕"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "westin-yilan-stay-birthday",
@@ -6282,8 +6265,7 @@
       "茶飲",
       "手搖",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "naptea-birthday",
@@ -6473,8 +6455,7 @@
       "舒芙蕾",
       "精品咖啡",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "komeda-birthday",
@@ -6533,8 +6514,7 @@
       "法式甜點",
       "草莓千層",
       "麵包"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "kssogo-birthday",
@@ -6666,8 +6646,7 @@
       "購物中心",
       "高雄",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "qsquare-birthday",
@@ -6779,8 +6758,7 @@
       "服飾",
       "折價券",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "books-tw-birthday",
@@ -6869,8 +6847,7 @@
       "家具",
       "居家",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "hola-birthday",
@@ -6896,8 +6873,7 @@
       "居家",
       "寢具",
       "折價券"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "trplus-birthday",
@@ -6935,8 +6911,7 @@
       "居家修繕",
       "DIY",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "matsukiyo-birthday",
@@ -6967,8 +6942,7 @@
       "日系藥妝",
       "美妝",
       "會員"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "jpmed-birthday",
@@ -7096,8 +7070,7 @@
       "電商",
       "3C",
       "網購"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "showtimes-cinema-birthday",
@@ -7420,8 +7393,7 @@
       "博物館",
       "台南",
       "展覽"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "cashbox-ktv-birthday",
@@ -7929,8 +7901,7 @@
       "燒肉",
       "台中名店",
       "玫瑰肉盤"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "timhowan-birthday",
@@ -8436,8 +8407,7 @@
       "韓式烤肉",
       "烤肉蛋糕",
       "當月壽星"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "mongobeef-hotpot-birthday",
@@ -8470,8 +8440,7 @@
       "麻辣鍋吃到飽",
       "壽星半價",
       "當月壽星"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "ichibanchi-sukiyaki-birthday",
@@ -9599,8 +9568,7 @@
       "瓦城集團",
       "泰式料理",
       "摩摩喳喳"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "taipeigarden-twogather-birthday",
@@ -9835,7 +9803,8 @@
       "礁溪溫泉",
       "一泊二食",
       "生日蛋糕"
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "evergreen-jiaosi-stay-birthday",
@@ -9860,8 +9829,7 @@
       "礁溪溫泉",
       "免費升等",
       "一泊二食"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "ldchotels-palais-fleur-birthday",
@@ -9973,8 +9941,7 @@
       "雲林斗六",
       "港式餐廳",
       "三好酒店"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "janfusun-hotel-yunlin-birthday",
@@ -10069,8 +10036,7 @@
       "嘉義縣太保",
       "飯店吃到飽",
       "7折"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "niceprince-chiayi-birthday",
@@ -10298,8 +10264,7 @@
       "基隆海景",
       "飯店吃到飽",
       "75折"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "silksplace-yilan-birthday",
