@@ -1508,8 +1508,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1546,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1926,8 +1924,7 @@
         "district": "竹北市",
         "address": "新竹縣竹北市光明六路東一段265號2樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "windsor-taichung-cafe-birthday-2026",
@@ -2076,8 +2073,7 @@
         "district": "東區",
         "address": "臺南市東區中華東路一段368號"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "grand-hotel-kaohsiung-wanfu-birthday-2026",
@@ -2261,8 +2257,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -6379,7 +6374,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-04",
     "sourceURL": "https://www.dayungs.com/",
     "tags": [
       "水果茶",
