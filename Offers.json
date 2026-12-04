@@ -1962,7 +1962,8 @@
         "district": "西屯區",
         "address": "臺中市西屯區臺灣大道四段610號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "wyndham-sunmoonlake-gourmet-birthday",
@@ -1998,7 +1999,8 @@
         "district": "魚池鄉",
         "address": "南投縣魚池鄉中正路312號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "hsin-hotel-chiayi-birthday-2026",
@@ -2073,7 +2075,8 @@
         "district": "東區",
         "address": "臺南市東區中華東路一段368號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "grand-hotel-kaohsiung-wanfu-birthday-2026",
@@ -10389,8 +10392,7 @@
       "台東知本",
       "溫泉飯店",
       "老爺集團"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "papago-taitung-birthday",
