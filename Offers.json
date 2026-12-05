@@ -179,13 +179,14 @@
       "請前往官網確認適用館別與點數回饋說明。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://www.skm.com.tw/MemberSilver",
     "tags": [
       "百貨",
       "會員",
       "點數"
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "muji-passport",
@@ -1508,8 +1509,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1547,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1568,7 +1567,7 @@
       "請前往官網確認最新條件並提前預約。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://taipei.metropolitan.tw/whatsnew/BirthdayPromotion_delicious_brilliant.html",
     "bookingURL": "https://inline.app/booking/-MxgmQDOOfYYerJ9JJ0p:inline-live-2/-MxgmQS49yNnAJdqPV7n",
     "validThrough": "2026-12-30",
@@ -2259,8 +2258,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -4548,14 +4546,13 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://www.woosa.com.tw/",
     "tags": [
       "鬆餅",
       "洋食",
       "聚餐"
-    ],
-    "sourceStatus": "unavailable"
+    ]
   },
   {
     "id": "shinye-nagomi-birthday",
@@ -8015,7 +8012,7 @@
       "提前訂位告知並出示身分證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://www.howard-hotels.com.tw/zh_TW",
     "tags": [
       "飯店吃到飽",
@@ -8041,7 +8038,7 @@
       "提前預約並於結帳出示證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://www.howard-hotels.com.tw/zh_TW",
     "tags": [
       "飯店餐廳",
@@ -8066,7 +8063,7 @@
       "透過官網預訂壽星住房專案，入住時出示證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://www.howard-hotels.com.tw/zh_TW",
     "tags": [
       "墾丁住宿",
@@ -8095,7 +8092,7 @@
       "於 SOGO APP 領取電子生日券並至館內兌換。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-05",
     "sourceURL": "https://info.sogo.com.tw/",
     "tags": [
       "百貨公司",
@@ -10393,8 +10390,7 @@
       "台東知本",
       "溫泉飯店",
       "老爺集團"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "papago-taitung-birthday",
