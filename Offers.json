@@ -1508,8 +1508,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1546,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -2259,8 +2257,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -8779,7 +8776,7 @@
       "提前訂位告知慶生並於現場出示證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "sourceURL": "https://www.apointsteak.com.tw/",
     "bookingURL": "https://inline.app/booking/-N589bPH1l7CRf9ZhJlG:inline-live-2/-N589bpgfT6kyncTU7qe",
     "tags": [
