@@ -305,7 +305,7 @@
       "請前往官網或 MOS Order App 查看生日券面規範。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "sourceURL": "https://www.mos.com.tw/member/faq_detail.aspx?id=4",
     "reservable": false,
     "tags": [
@@ -10472,6 +10472,1088 @@
       "金門金湖",
       "五星飯店",
       "昇恆昌"
+    ]
+  },
+  {
+    "id": "cc-amex-platinum-buffet",
+    "merchant": "美國運通 AE 白金卡・五星飯店美饌",
+    "title": "晶華／君悅／美福等 20+ 五星飯店 2 人同行 1 人免費（5 折）",
+    "summary": "持美國運通簽帳白金卡於全台超過 20 間五星飯店自助餐與餐廳享兩人同行五折，指定米其林餐廳享 85 折。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "美國運通指定白金卡正附卡持卡人，須提前預約並排除特殊節日，詳見官網。"
+    ],
+    "redemption": [
+      "提前向配合飯店訂位並告知使用美國運通美饌優惠，結帳刷指定卡別。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.americanexpress.com/tw/",
+    "tags": [
+      "信用卡",
+      "買一送一",
+      "五星飯店",
+      "美國運通"
+    ]
+  },
+  {
+    "id": "cc-visa-infinite-buffet",
+    "merchant": "Visa 無限卡・頂級饗宴買一送一",
+    "title": "平日兩人同行一人免費（君悅／漢來海港／金典／寒沐等）",
+    "summary": "台灣發行 Visa 無限卡／商務無限卡持卡人，透過專屬平台預約全台精選五星飯店平日自助餐享買一送一。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "臺中市",
+      "高雄市",
+      "宜蘭縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "Visa 無限卡持卡人，每月限量名額、每戶全年限用 4 次，需另加原價服務費。"
+    ],
+    "redemption": [
+      "每月開放時透過肯驛專屬預約平台搶位，並以 Visa 無限卡全額付款。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.freeliving.com.tw/",
+    "tags": [
+      "信用卡",
+      "買一送一",
+      "Visa無限卡",
+      "飯店吃到飽"
+    ]
+  },
+  {
+    "id": "cc-cathay-cube-inline",
+    "merchant": "國泰世華 CUBE 卡／世界卡・饗美食",
+    "title": "inline 專屬訂位保留席＋樂饗購餐飲最高 3% 起・世界卡 5 折起",
+    "summary": "國泰卡友享 inline 人氣餐廳與 Buffet 專屬保留席，CUBE 卡切換樂饗購享餐飲高回饋，世界卡享五星餐廳 5 折起。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "國泰世華 CUBE 卡／世界卡持卡人，詳細回饋比例與配合餐廳依官網公告。"
+    ],
+    "redemption": [
+      "切換 CUBE App 樂饗購權益刷卡，或透過國泰專屬 inline 頁預約保留席。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.cathaybk.com.tw/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "inline保留席",
+      "國泰CUBE",
+      "3%回饋"
+    ]
+  },
+  {
+    "id": "cc-dbs-dining",
+    "merchant": "星展飛行世界之極／饗樂生活卡",
+    "title": "遠東 Café／君悅／漢來海港 2 人 5 折起・王品集團刷卡禮遇",
+    "summary": "星展頂級卡於全台精選五星飯店自助餐享兩人 5 折起或 75 折，饗樂生活卡享王品集團常態專屬回饋。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "星展銀行指定信用卡持卡人，部分專案需事前預約，詳細依官網公告。"
+    ],
+    "redemption": [
+      "預訂時告知使用星展卡友專案並以指定卡片刷卡付款。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.dbs.com.tw/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "星展銀行",
+      "王品集團",
+      "五星飯店"
+    ]
+  },
+  {
+    "id": "cc-taishin-richart-dining",
+    "merchant": "台新太陽／玫瑰卡・好饗刷餐飲",
+    "title": "全台餐廳與外送最高 3.3% 回饋＋頂級卡五星飯店 75 折起",
+    "summary": "切換「好饗刷」權益於全台實體餐廳聚餐享高比例台新 Point 回饋，頂級卡另享精選飯店餐廳 75 折起。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "台新指定信用卡持卡人並完成當日權益切換，詳見台新銀行官網。"
+    ],
+    "redemption": [
+      "於 Richart Life App 切換好饗刷權益，聚餐結帳直接刷卡。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.taishinbank.com.tw/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "台新銀行",
+      "餐飲回饋",
+      "聚餐刷卡"
+    ]
+  },
+  {
+    "id": "cc-esun-unicard-dining",
+    "merchant": "玉山 Unicard・百大特店餐飲回饋",
+    "title": "連鎖餐飲、咖啡與日常聚餐享最高 3.5%～4.5% e point 回饋",
+    "summary": "玉山 Unicard 搭配簡單選／任意選方案，涵蓋王品、瓦城、星巴克與全台人氣連鎖餐飲高回饋。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "玉山 Unicard 持卡人並於玉山 Wallet 設定方案，詳細上限依官網公告。"
+    ],
+    "redemption": [
+      "透過玉山 Wallet 設定餐飲特店並刷卡或綁定行動支付消費。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.esunbank.com/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "玉山Unicard",
+      "餐飲回饋",
+      "日常聚餐"
+    ]
+  },
+  {
+    "id": "cc-hsbc-liveplus-dining",
+    "merchant": "滙豐 Live+ 現金回饋卡・餐飲 3.88%",
+    "title": "全台實體餐廳、速食與連鎖餐飲最高 3.88% 現金積點",
+    "summary": "免每日切權益！國內餐廳、咖啡、百貨美食街與聚餐消費常態享高額現金回饋，適合多人聚餐主揪刷卡。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "滙豐 Live+ 現金回饋卡持卡人，回饋上限與認定通路依官網公告。"
+    ],
+    "redemption": [
+      "於全台餐廳直接刷卡消費即自動計算現金積點回饋。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.hsbc.com.tw/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "滙豐Live+",
+      "3.88%",
+      "主揪神卡"
+    ]
+  },
+  {
+    "id": "cc-ubot-wowfms-sat",
+    "merchant": "聯邦信用卡 × 王品瘋 Pay 週六 6%",
+    "title": "每週六綁定瘋 Pay 於王品全集團消費最高 6% 瘋點數",
+    "summary": "王品牛排、西堤、陶板屋、聚、石二鍋、肉次方、和牛涮等全集團品牌，週末聚餐疊加最高 6% 回饋。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "聯邦指定信用卡綁定王品瘋 Pay 付款，詳細名額與上限依官網公告。"
+    ],
+    "redemption": [
+      "於王品瘋美食 App 綁定聯邦卡，週六聚餐以瘋 Pay 結帳。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.ubot.com.tw/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "王品瘋Pay",
+      "6%回饋",
+      "週末聚餐"
+    ]
+  },
+  {
+    "id": "cc-sinopac-hotel-dining",
+    "merchant": "永豐銀行頂級卡・精選五星飯店 75 折",
+    "title": "全台配合五星飯店自助餐與特色餐廳常態 75 折起",
+    "summary": "持永豐指定世界卡／頂級卡至合作星級飯店餐廳聚餐享 75 折起優惠，適合家庭與商務聚會。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "永豐銀行指定頂級卡持卡人，須提前訂位並排除特殊節日，詳見官網。"
+    ],
+    "redemption": [
+      "訂位告知使用永豐卡友專案，現場以指定信用卡結帳。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://bank.sinopac.com/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "永豐銀行",
+      "飯店75折",
+      "家庭聚餐"
+    ]
+  },
+  {
+    "id": "cc-ctbc-dining-deals",
+    "merchant": "中國信託信用卡・全台美食刷卡優惠",
+    "title": "精選飯店自助餐與連鎖餐廳平日折扣與點數折抵",
+    "summary": "中信卡友於合作飯店餐廳、燒肉、鍋物與異國料理享專屬刷卡折扣或紅利點數折抵餐費。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "中國信託信用卡持卡人，適用餐廳名單與折扣依官網最新公告。"
+    ],
+    "redemption": [
+      "結帳前主動告知使用中信卡友優惠並以指定卡片付款。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.ctbcbank.com/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "中國信託",
+      "聚餐折扣",
+      "連鎖餐廳"
+    ]
+  },
+  {
+    "id": "cc-fubon-dining-deals",
+    "merchant": "台北富邦信用卡・人氣餐飲與飯店專案",
+    "title": "富邦 J 卡與頂級卡享指定餐廳折扣與高回饋",
+    "summary": "涵蓋全台多家合作五星飯店自助餐、日韓料理與連鎖餐廳常態優惠，適合日常與週末聚餐。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "creditCard",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "台北富邦指定信用卡持卡人，詳細條件與登錄規定依官網公告。"
+    ],
+    "redemption": [
+      "依活動規定完成登錄或訂位告知，結帳刷富邦信用卡。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.fubon.com/banking/",
+    "reservable": false,
+    "tags": [
+      "信用卡",
+      "富邦銀行",
+      "聚餐優惠",
+      "飯店餐廳"
+    ]
+  },
+  {
+    "id": "deal-wowfms-everyday",
+    "merchant": "王品瘋美食會員（20+ 品牌常態回饋）",
+    "title": "全集團常態 3% 瘋點數（1 點折 1 元）＋不定期贈菜券",
+    "summary": "吃王品牛排、西堤、陶板屋、石二鍋、聚、肉次方、和牛涮、青花驕等 20+ 品牌皆可常態累點折現。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費註冊王品瘋美食 App 會員即可使用，詳細點數效期依官網公告。"
+    ],
+    "redemption": [
+      "結帳時出示王品瘋美食會員條碼累點或折抵餐費。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.wowfms.com/",
+    "tags": [
+      "常態好康",
+      "王品集團",
+      "3%點數",
+      "聚餐必備"
+    ]
+  },
+  {
+    "id": "deal-ieat-everyday",
+    "merchant": "iEAT 饗愛吃會員（饗食天堂／旭集／饗饗）",
+    "title": "全台饗賓 9 大品牌常態 2%～5% 點數折抵與會員日優惠",
+    "summary": "涵蓋饗食天堂、旭集、饗饗、開飯川食堂、饗泰多、果然匯、真珠、小福利，每次聚餐累點直接折現金。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費加入 iEAT 饗愛吃 App 會員，依消費等級享 2%～5% 回饋。"
+    ],
+    "redemption": [
+      "透過饗賓官網訂位並於結帳時出示 iEAT 會員條碼累點折抵。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.feastogether.com.tw/",
+    "bookingURL": "https://www.feastogether.com.tw/",
+    "tags": [
+      "常態好康",
+      "饗賓集團",
+      "Buffet",
+      "集點折現"
+    ]
+  },
+  {
+    "id": "deal-hilai-everyday",
+    "merchant": "漢來美食 來美食 APP（海港／島語／湯包）",
+    "title": "新會員入會折價券＋全品牌常態點數折抵與專屬活動",
+    "summary": "免費下載來美食 APP，聚餐吃漢來海港、島語、漢來上海湯包、名人坊、翠園皆享會員折價與集點。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費註冊來美食 APP 會員，詳細券種與門檻依官網公告。"
+    ],
+    "redemption": [
+      "於 APP 票匣領取會員券，用餐結帳時出示核銷。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.hilai-foods.com/",
+    "tags": [
+      "常態好康",
+      "漢來美食",
+      "入會禮",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "deal-jhujian-everyday",
+    "merchant": "築間餐飲會員（聚餐點數免費換肉盤）",
+    "title": "每次消費累點免費換肉盤／海鮮，全台多縣市通用",
+    "summary": "吃築間幸福鍋物、燒肉 Smile、有之和牛、本格和牛皆可累積點數，超高 CP 值免費換牛豬海鮮盤。",
+    "category": "dining",
+    "cuisine": "hotpot",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費加入築間官方會員，詳細兌換點數門檻依官網公告。"
+    ],
+    "redemption": [
+      "點餐或結帳時報會員手機號碼累點，並於會員頁兌換肉盤券。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.jhujian.com.tw/",
+    "tags": [
+      "常態好康",
+      "築間集團",
+      "免費換肉盤",
+      "火鍋燒肉"
+    ]
+  },
+  {
+    "id": "deal-wa10-everyday",
+    "merchant": "瓦城泰統 wa10 會員（泰式／中式聚餐）",
+    "title": "瓦城／時時香／1010 湘／非常泰常態集點與菜色券",
+    "summary": "多人聚餐吃瓦城、時時香、1010 湘、非常泰、大心皆可累積點數並領取不定期人氣加菜兌換券。",
+    "category": "dining",
+    "cuisine": "other",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "嘉義市",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費加入 wa10 官方會員，詳細優惠依官方系統公告。"
+    ],
+    "redemption": [
+      "點餐前出示 wa10 會員條碼累點與使用兌換券。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.ttfb.com/",
+    "tags": [
+      "常態好康",
+      "瓦城集團",
+      "多人聚餐",
+      "免費加菜"
+    ]
+  },
+  {
+    "id": "deal-kanpai-everyday",
+    "merchant": "乾杯集團 KANPAI POINTS 會員",
+    "title": "乾杯／老乾杯／黑毛屋／麻辣 45 常態積點折現金",
+    "summary": "聚餐吃燒肉或頂級鍋物累點，並享不定期會員招待菜與入會禮遇。",
+    "category": "dining",
+    "cuisine": "barbecue",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費加入乾杯官方 LINE 會員，詳細點數規則依官網公告。"
+    ],
+    "redemption": [
+      "結帳前出示乾杯 LINE 會員條碼累點或折抵。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.kanpai.com.tw/",
+    "bookingURL": "https://inline.app/booking/-Ksq_LYziPrwRXZXlsQT/-N7z6hF7kXdLjH9fEf9b",
+    "tags": [
+      "常態好康",
+      "乾杯集團",
+      "燒肉",
+      "鍋物"
+    ]
+  },
+  {
+    "id": "deal-starbucks-bogo",
+    "merchant": "星巴克星禮程・好友分享買一送一",
+    "title": "全台 22 縣市門市常態好友分享日買一送一＋集星換免費飲品",
+    "summary": "星巴克不定期推出好友分享買一送一與星禮程金星回饋，全台包含澎湖、金門、馬祖門市皆可累星。",
+    "category": "cafe",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "澎湖縣",
+      "金門縣",
+      "連江縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "星禮程會員或依官網當次好友分享活動規定，部分門市排除詳見官網。"
+    ],
+    "redemption": [
+      "購買兩杯大杯以上冰熱／口味一致飲料享買一送一，或出示星禮程累星。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.starbucks.com.tw/",
+    "reservable": false,
+    "tags": [
+      "常態好康",
+      "買一送一",
+      "星巴克",
+      "咖啡"
+    ]
+  },
+  {
+    "id": "deal-eztable-prepay",
+    "merchant": "EZTABLE 簡單桌・獨家預付餐券 8 折起",
+    "title": "全台數百家五星飯店 Buffet、牛排與餐酒館預訂享獨家折扣",
+    "summary": "平時聚餐約會透過 EZTABLE 預付訂位，可享獨家 8 折～9 折、免費升級飲品或免服務費方案。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "透過 EZTABLE 線上預訂指定獨家方案，詳細取消規定依各餐廳頁面。"
+    ],
+    "redemption": [
+      "線上選好餐廳與時段完成預付訂位，現場報到直接享優惠。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://tw.eztable.com/",
+    "bookingURL": "https://tw.eztable.com/",
+    "tags": [
+      "常態好康",
+      "EZTABLE",
+      "8折起",
+      "線上訂位"
+    ]
+  },
+  {
+    "id": "deal-funnow-bistro",
+    "merchant": "FunNow 即時預訂・餐酒館與約會餐廳折抵",
+    "title": "精選餐酒館、火鍋、按摩與約會體驗即時預訂享專屬優惠",
+    "summary": "臨時約吃飯或下班小酌，透過 FunNow 即時預訂精選餐酒館與餐廳享獨家套餐價與免費招待。",
+    "category": "dining",
+    "cuisine": "western",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "線上"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "註冊 FunNow 會員並線上預訂配合方案，詳細條件依官方頁面。"
+    ],
+    "redemption": [
+      "於 FunNow 挑選時段預訂，到店出示核銷碼即可。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.myfunnow.com/",
+    "bookingURL": "https://www.myfunnow.com/",
+    "tags": [
+      "常態好康",
+      "FunNow",
+      "餐酒館",
+      "約會聚餐"
+    ]
+  },
+  {
+    "id": "deal-mcdonalds-weekly",
+    "merchant": "麥當勞 APP・每週常態優惠券與買一送一",
+    "title": "每週更新雞塊／薯條／咖啡買一送一與超值套餐折扣券",
+    "summary": "全台門市每週自動更新點心買一送一、百元特餐與 M Point 兌換免費餐點，日常省錢必備。",
+    "category": "dining",
+    "cuisine": "western",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "澎湖縣",
+      "金門縣",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費下載麥當勞 APP 註冊即可領取，每週券種依 APP 公告。"
+    ],
+    "redemption": [
+      "至門市櫃檯、自助點餐機或得來速掃描 APP 優惠券條碼。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.mcdonalds.com/tw/zh-tw.html",
+    "reservable": false,
+    "tags": [
+      "常態好康",
+      "買一送一",
+      "麥當勞",
+      "省錢必備"
+    ]
+  },
+  {
+    "id": "deal-pkcard-kfc-pizzahut",
+    "merchant": "肯德基／必勝客 PK 雙饗卡・常態 2.5% 回饋",
+    "title": "炸雞披薩聚餐享常態 2.5% 點數折抵＋APP 專屬超值套餐",
+    "summary": "多人聚餐訂披薩炸雞必備，每筆訂單回饋點數折現金，並有常態會員獨享餐與買一送一快閃。",
+    "category": "dining",
+    "cuisine": "western",
+    "scope": "diningDeal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "桃園市",
+      "新竹市",
+      "新竹縣",
+      "苗栗縣",
+      "臺中市",
+      "彰化縣",
+      "南投縣",
+      "雲林縣",
+      "嘉義市",
+      "嘉義縣",
+      "臺南市",
+      "高雄市",
+      "屏東縣",
+      "宜蘭縣",
+      "花蓮縣",
+      "臺東縣",
+      "澎湖縣",
+      "金門縣",
+      "連鎖指定門市",
+      "線上"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "免費下載 PK 雙饗卡 APP 成為會員，詳細活動依官網公告。"
+    ],
+    "redemption": [
+      "於 PK APP 線上訂餐或門市報會員手機號碼享優惠與累點。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.pkcard.com.tw/",
+    "reservable": false,
+    "tags": [
+      "常態好康",
+      "肯德基",
+      "必勝客",
+      "多人聚餐"
+    ]
+  },
+  {
+    "id": "seasonal-grandhyatt-festive",
+    "merchant": "台北君悅酒店・節慶與年末團體聚餐專案",
+    "title": "聖誕、跨年、尾牙春酒自助餐與精選餐廳團體早鳥專案",
+    "summary": "台北信義區指標五星飯店，各大節日與年末聚餐推出限定大餐與尾牙春酒優惠方案。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "seasonal",
+    "areas": [
+      "臺北市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "依各檔期節慶專案規定，熱門節日建議提前 2～4 週線上搶位。"
+    ],
+    "redemption": [
+      "前往官網查看當季節慶菜單並提前完成線上訂位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.hyatt.com/zh-HK/hotel/taiwan/grand-hyatt-taipei/TPEGH",
+    "tags": [
+      "節日限定",
+      "年末聚餐",
+      "五星飯店",
+      "尾牙春酒"
+    ]
+  },
+  {
+    "id": "seasonal-feastogether-festive",
+    "merchant": "饗賓集團・節日聚餐與年菜外帶早鳥",
+    "title": "饗食天堂／旭集／開飯川食堂節慶聚餐與外帶套餐優惠",
+    "summary": "涵蓋聖誕、跨年、春節年菜與母親節等重要節日聚餐與外帶預購早鳥禮遇。",
+    "category": "dining",
+    "cuisine": "buffet",
+    "scope": "seasonal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "依官網各檔期預購與訂位規則為準，熱門檔期名額有限。"
+    ],
+    "redemption": [
+      "透過饗賓官方訂位系統或官網預購專區提早預訂。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.feastogether.com.tw/",
+    "bookingURL": "https://www.feastogether.com.tw/",
+    "tags": [
+      "節日限定",
+      "家族聚餐",
+      "饗食天堂",
+      "早鳥優惠"
+    ]
+  },
+  {
+    "id": "seasonal-lebledor-party",
+    "merchant": "金色三麥・多人派對與節慶精釀聚餐",
+    "title": "節日聚餐大拼盤、尾牙春酒包場與精釀啤酒分享組優惠",
+    "summary": "適合公司聚餐、朋友交換禮物與跨年派對，推出多人分享套餐與精釀加購優惠。",
+    "category": "dining",
+    "cuisine": "western",
+    "scope": "seasonal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹市",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "依各檔期多人分享套餐與訂位規定，詳細條件依官網公告。"
+    ],
+    "redemption": [
+      "提前透過官網或 inline 預約多人座位並告知參與節慶方案。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.lebledor.com/",
+    "bookingURL": "https://inline.app/booking/lebledor/",
+    "tags": [
+      "節日限定",
+      "派對聚餐",
+      "精釀啤酒",
+      "多人分享"
+    ]
+  },
+  {
+    "id": "seasonal-tgifridays-feast",
+    "merchant": "TGI FRIDAYS・節慶雙人／四人分享餐",
+    "title": "聖誕、跨年、情人節與週末聚餐限定炭烤豬肋排分享組",
+    "summary": "美式熱鬧聚餐首選，每逢節日推出雙人與四人豪華分享餐優惠與加價購調酒。",
+    "category": "dining",
+    "cuisine": "western",
+    "scope": "seasonal",
+    "areas": [
+      "臺北市",
+      "新北市",
+      "桃園市",
+      "新竹縣",
+      "臺中市",
+      "臺南市",
+      "高雄市",
+      "連鎖指定門市"
+    ],
+    "window": "依活動規定",
+    "eligibility": [
+      "依官網各檔期節慶套餐供應期間為準，建議提前訂位。"
+    ],
+    "redemption": [
+      "前往官網查看當季分享餐並預約座位。"
+    ],
+    "verification": "official",
+    "checkedOn": "2026-12-08",
+    "sourceURL": "https://www.tgifridays.com.tw/",
+    "bookingURL": "https://inline.app/booking/-KzvYo7DTgcAy5Kb4khD",
+    "tags": [
+      "節日限定",
+      "美式餐廳",
+      "多人分享餐",
+      "聚餐"
     ]
   }
 ]
