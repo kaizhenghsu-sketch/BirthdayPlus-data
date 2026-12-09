@@ -1508,8 +1508,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1546,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -2000,7 +1998,8 @@
         "district": "魚池鄉",
         "address": "南投縣魚池鄉中正路312號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "hsin-hotel-chiayi-birthday-2026",
@@ -2260,8 +2259,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -5033,7 +5031,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-09",
     "sourceURL": "https://www.0800076666.com.tw/",
     "reservable": false,
     "tags": [
@@ -8780,7 +8778,7 @@
       "提前訂位告知慶生並於現場出示證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "sourceURL": "https://www.apointsteak.com.tw/",
     "bookingURL": "https://inline.app/booking/-N589bPH1l7CRf9ZhJlG:inline-live-2/-N589bpgfT6kyncTU7qe",
     "tags": [
@@ -10393,7 +10391,8 @@
       "台東知本",
       "溫泉飯店",
       "老爺集團"
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "papago-taitung-birthday",
