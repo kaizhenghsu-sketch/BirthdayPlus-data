@@ -112,7 +112,8 @@
       "主餐",
       "家具",
       "ikea"
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "uniqlo-online",
@@ -224,8 +225,7 @@
       "會員",
       "居家",
       "文具"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "eslite-gold",
@@ -1267,7 +1267,7 @@
       "請前往 Mister Donut 官網查詢最新優惠活動。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.misterdonut.com.tw/",
     "tags": [
       "甜甜圈",
@@ -1509,8 +1509,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1548,8 +1547,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1626,8 +1624,7 @@
         "sourceURL": "https://www.shangri-la.com/tc/taipei/fareasternplazashangrila/dining/restaurants/cafe-at-far-eastern/",
         "bookingURL": "https://hq.hero-cloud.com/accounts/shangrilagroup/chi/tms/booking/main/url:tpe_cafe_at_far_eastern"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-banqiao-jiayan-birthday",
@@ -1855,8 +1852,7 @@
         "district": "龜山區",
         "address": "桃園市龜山區復興一路2號5樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "lakeshore-hsinchu-steak-birthday-2026",
@@ -2136,7 +2132,7 @@
       "請前往川湯春天官網查詢活動與預訂電話。"
     ],
     "verification": "official",
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.chuang-tang.com.tw/2026birthday-special/",
     "validFrom": "2026-03-01",
     "validThrough": "2026-12-31",
@@ -2264,8 +2260,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -4992,7 +4987,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.pec21c.com.tw/",
     "reservable": false,
     "tags": [
@@ -5334,8 +5329,7 @@
       "吃到飽",
       "圓山",
       "台北"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "regent-taipei-stay-birthday",
@@ -7109,7 +7103,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.showtimes.com.tw/",
     "tags": [
       "電影",
@@ -7621,7 +7615,7 @@
       "預先訂位並於王品瘋美食 App 領券出示。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.wowprime.com/zh-tw/",
     "bookingURL": "https://inline.app/booking/-NEd6gWFYYn694vcUeG2/in-line-ui?language=zh-TW",
     "tags": [
@@ -8785,7 +8779,7 @@
       "提前訂位告知慶生並於現場出示證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.apointsteak.com.tw/",
     "bookingURL": "https://inline.app/booking/-N589bPH1l7CRf9ZhJlG:inline-live-2/-N589bpgfT6kyncTU7qe",
     "tags": [
@@ -10165,7 +10159,7 @@
       "至售票處主動出示證件核對免費入園。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.conas-choc.com/",
     "tags": [
       "南投埔里",
@@ -10418,7 +10412,7 @@
       "透過官網預訂並於訂房備註慶生。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "sourceURL": "https://www.papago-resort.com/",
     "tags": [
       "台東池上",
