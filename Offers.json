@@ -1267,7 +1267,7 @@
       "請前往 Mister Donut 官網查詢最新優惠活動。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.misterdonut.com.tw/",
     "tags": [
       "甜甜圈",
@@ -1509,8 +1509,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1548,8 +1547,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1700,8 +1698,7 @@
         "address": "新北市貢寮區福隆里福隆街41號",
         "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/restaurant-detail/arcadiacafe/"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fullon-fulong-dimsum-birthday-2026",
@@ -1739,8 +1736,7 @@
         "address": "新北市貢寮區福隆里福隆街41號",
         "sourceURL": "https://www.fullon-hotels.com.tw/fl/tw/restaurant-detail/dimsum/"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "rododo-birthday-keelung-ai2",
@@ -2078,7 +2074,8 @@
         "district": "東區",
         "address": "臺南市東區中華東路一段368號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "grand-hotel-kaohsiung-wanfu-birthday-2026",
@@ -2262,8 +2259,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -3182,7 +3178,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.jmtbbq.com.tw/",
     "bookingURL": "https://inline.app/booking/-MZkn6q7kecVK7gWq_eA:inline-live-2",
     "tags": [
@@ -3277,7 +3273,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.verythai.com.tw/",
     "tags": [
       "泰式",
@@ -3923,7 +3919,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.crun.com.tw/",
     "tags": [
       "燒肉",
@@ -4232,7 +4228,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.saboten.com.tw/",
     "tags": [
       "豬排",
@@ -4990,7 +4986,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.pec21c.com.tw/",
     "reservable": false,
     "tags": [
@@ -7192,7 +7188,7 @@
       "請點擊前往官方網站查看完整條款與兌換方式。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "sourceURL": "https://www.in89cinemax.com/",
     "tags": [
       "電影",
@@ -9809,8 +9805,7 @@
       "礁溪溫泉",
       "一泊二食",
       "生日蛋糕"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "evergreen-jiaosi-stay-birthday",
@@ -10395,8 +10390,7 @@
       "台東知本",
       "溫泉飯店",
       "老爺集團"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "papago-taitung-birthday",
