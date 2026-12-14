@@ -1508,8 +1508,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1546,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1888,7 +1886,8 @@
         "district": "東區",
         "address": "新竹市東區民生路177號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "sheraton-hsinchu-feast-month-2026",
@@ -1926,7 +1925,8 @@
         "district": "竹北市",
         "address": "新竹縣竹北市光明六路東一段265號2樓"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "windsor-taichung-cafe-birthday-2026",
@@ -2259,8 +2259,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -4172,7 +4171,8 @@
       "日式定食",
       "御膳",
       "聚餐"
-    ]
+    ],
+    "sourceStatus": "unavailable"
   },
   {
     "id": "ootoya-birthday",
