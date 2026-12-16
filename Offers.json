@@ -1148,7 +1148,7 @@
       "請前往高雄承億酒店官網查看最新慶生住房方案。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "sourceURL": "https://www.taiurbanresort.com.tw/",
     "validThrough": "2026-12-31",
     "tags": [
@@ -1179,7 +1179,7 @@
       "請前往承億文旅官網登入會員查看生日折價券。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "sourceURL": "https://www.hotelday.com.tw/",
     "tags": [
       "文旅",
@@ -1508,8 +1508,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-metrobuffet/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "caesar-metro-jiayan-birthday-2026",
@@ -1547,8 +1546,7 @@
         "address": "臺北市萬華區艋舺大道167號",
         "bookingURL": "https://www.tablecheck.com/zh-TW/caesar-metro-jiayan/reserve/landing"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "jr-metropolitan-brilliant-birthday-2026",
@@ -1851,8 +1849,7 @@
         "district": "龜山區",
         "address": "桃園市龜山區復興一路2號5樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "lakeshore-hsinchu-steak-birthday-2026",
@@ -1927,7 +1924,8 @@
         "district": "竹北市",
         "address": "新竹縣竹北市光明六路東一段265號2樓"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "windsor-taichung-cafe-birthday-2026",
@@ -1965,7 +1963,8 @@
         "district": "西屯區",
         "address": "臺中市西屯區臺灣大道四段610號"
       }
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "wyndham-sunmoonlake-gourmet-birthday",
@@ -2260,8 +2259,7 @@
         "district": "臺東市",
         "address": "臺東縣臺東市正氣路316號1樓"
       }
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "fourpoints-penghu-eatery-birthday",
@@ -9588,7 +9586,7 @@
       "提前訂位並於現場出示身分證件。"
     ],
     "verification": "official",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "sourceURL": "https://www.taiurbanresort.com.tw/",
     "tags": [
       "高雄飯店吃到飽",
@@ -9777,7 +9775,8 @@
       "礁溪溫泉",
       "一泊二食",
       "生日蛋糕"
-    ]
+    ],
+    "sourceStatus": "changed"
   },
   {
     "id": "evergreen-jiaosi-stay-birthday",
@@ -10362,8 +10361,7 @@
       "台東知本",
       "溫泉飯店",
       "老爺集團"
-    ],
-    "sourceStatus": "changed"
+    ]
   },
   {
     "id": "papago-taitung-birthday",
